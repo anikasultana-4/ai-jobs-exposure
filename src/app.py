@@ -60,6 +60,7 @@ def fmt_p(p):
     return "< 0.001" if p < 0.001 else f"= {p:.3f}"
 
 
+REPO_URL = "https://github.com/anikasultana-4/ai-jobs-exposure"
 REPORT = False  # True when rendering the printable full report
 
 
@@ -599,5 +600,9 @@ if choice == "Full report (for PDF export)":
     for name, fn in SECTIONS.items():
         fn()
         st.divider()
+    st.header("Code Repository")
+    st.markdown(f"All source code, data, figures and the AI decision log are available on GitHub:  \n"
+                f"**[{REPO_URL}]({REPO_URL})**  \n"
+                "Instructions for running the app are in the README.")
 else:
     SECTIONS[choice]()
