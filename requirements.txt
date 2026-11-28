@@ -1,0 +1,13 @@
+# Minimum versions. Tested with: streamlit 1.67, pandas 3.0, scipy 1.18,
+# scikit-learn 1.9, langchain-core 1.8, langchain-google-genai 4.5 (Python 3.13)
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.15          # needed for Welch's ANOVA: f_oneway(..., equal_var=False)
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+openpyxl>=3.1
+langchain-core>=0.3
+langchain-google-genai>=2.0
