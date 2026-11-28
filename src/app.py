@@ -60,6 +60,22 @@ def fmt_p(p):
     return "< 0.001" if p < 0.001 else f"= {p:.3f}"
 
 
+REPORT = False  # True when rendering the printable full report
+
+
+def tbl(d, hide_index=True):
+    """Interactive table in the app; static full-width table in the printable report."""
+    if REPORT:
+        st.table(d.reset_index(drop=True) if hide_index else d)
+    else:
+        st.dataframe(d, hide_index=hide_index, width="stretch")
+
+
+def esc(text):
+    """Stop Streamlit from reading $...$ as a maths formula."""
+    return str(text).replace("$", "\\$")
+
+
 def show(fig):
     st.pyplot(fig)
     plt.close(fig)
@@ -99,7 +115,9 @@ def section_overview():
     c3.metric("With automation score", int(df["automation_prob"].notna().sum()))
     c4.metric("Above-average AI exposure", int(df["high_ai"].sum()))
     st.subheader("Dataset preview")
-    st.dataframe(df.head(10), width="stretch")
+    preview_cols = ["soc", "occupation", "major_group", "ai_exposure", "median_salary",
+                    "education", "automation_prob", "salary_source"]
+    tbl(df[preview_cols].head(10).round(3) if REPORT else df.head(10))
     st.caption("One row per occupation after merging and cleaning. Salaries are in US dollars.")
 
 
@@ -119,7 +137,7 @@ def section_cleaning():
         "Matched to the 774 occupations": [774, report["matched_rows"]["salary"],
                                            report["matched_rows"]["education"], report["matched_rows"]["automation"]],
     })
-    st.dataframe(cov, hide_index=True, width="stretch")
+    tbl(cov)
 
     show(F.missing_values(report))
     st.caption("Figure 1. Missing values per variable before and after cleaning.")
@@ -140,10 +158,14 @@ def section_cleaning():
         "Model B)."
     )
     counts = report["salary_imputation_counts"]
-    st.dataframe(pd.DataFrame({"How the missing salary was filled": list(counts),
-                               "Occupations": list(counts.values())}), hide_index=True)
-    with st.expander("Occupations without an automation probability (examples)"):
-        st.write(report["unmatched_automation_examples"])
+    tbl(pd.DataFrame({"How the missing salary was filled": list(counts),
+                      "Occupations": list(counts.values())}))
+    if REPORT:
+        st.markdown("Examples of occupations without an automation probability: "
+                    + ", ".join(report["unmatched_automation_examples"]) + ".")
+    else:
+        with st.expander("Occupations without an automation probability (examples)"):
+            st.write(report["unmatched_automation_examples"])
 
     st.subheader("Outliers")
     show(F.salary_boxplot(df))
@@ -156,7 +178,7 @@ def section_cleaning():
         "right-skewed, so the log of salary is used for the Pearson correlation and the models; on the "
         "log scale the distribution is much more symmetric."
     )
-    st.dataframe(out[["occupation", "major_group", "median_salary"]], hide_index=True, width="stretch")
+    tbl(out[["occupation", "major_group", "median_salary", "salary_source"]].round(0))
 
 
 def section_eda():
@@ -164,7 +186,7 @@ def section_eda():
     st.subheader("Descriptive statistics")
     desc = df[["ai_exposure", "median_salary", "education", "automation_prob"]].describe().T
     desc.index = ["AI exposure", "Median salary (US$)", "Education score", "Automation probability"]
-    st.dataframe(desc.round(2), width="stretch")
+    tbl(desc.round(2), hide_index=False)
 
     show(F.ai_distribution(df))
     st.caption("Figure 3. Histogram of the AI exposure score with a density curve.")
@@ -177,9 +199,8 @@ def section_eda():
 
     st.subheader("Group-by aggregation: AI exposure by major occupational group")
     summ = rq2["summary"]
-    st.dataframe(summ.round(2).rename(columns={"count": "n", "mean": "mean exposure",
-                                               "median": "median exposure", "std": "SD"}),
-                 width="stretch")
+    tbl(summ.round(2).rename(columns={"count": "n", "mean": "mean exposure",
+                                      "median": "median exposure", "std": "SD"}), hide_index=False)
     show(F.group_means(summ))
     st.caption("Figure 4. Mean AI exposure per major group; blue = above average, orange = below.")
     top, bottom = summ.index[0], summ.index[-1]
@@ -241,8 +262,13 @@ def section_stats():
     )
     gh = rq2["games_howell"].copy()
     gh["significant"] = gh["p_adj"] < A.ALPHA
-    with st.expander("Games-Howell pairwise comparisons (all pairs)"):
-        st.dataframe(gh.round(4), hide_index=True, width="stretch")
+    if REPORT:
+        ns = gh[~gh["significant"]].head(8)
+        st.markdown("Examples of group pairs that do **not** differ significantly (Games-Howell):")
+        tbl(ns[["group_a", "group_b", "mean_diff", "p_adj"]].round(3))
+    else:
+        with st.expander("Games-Howell pairwise comparisons (all pairs)"):
+            st.dataframe(gh.round(4), hide_index=True, width="stretch")
     interpret(
         f"We reject H₀: average AI exposure clearly differs between types of work. The effect is very "
         f"large: group membership alone explains about {rq2['eta_sq']:.0%} of the variation in exposure. "
@@ -295,7 +321,7 @@ def section_stats():
 def _model_block(run, title, suffix):
     st.markdown(f"**{title}** — n = {run['n']} occupations (train {run['n_train']}, test {run['n_test']}); "
                 f"features: {', '.join(run['features'])}. Majority-class share = {run['majority_share']:.1%}.")
-    st.dataframe(A.results_table(run), hide_index=True, width="stretch")
+    tbl(A.results_table(run))
 
 
 def section_ml():
@@ -343,7 +369,12 @@ def section_ml():
         st.caption("Figure 11. Random Forest feature importance (Model set A).")
     with c2:
         st.markdown("**Logistic Regression coefficients** (standardized features)")
-        st.dataframe(coef.round(2).rename("coefficient").to_frame(), width="stretch", height=340)
+        if REPORT:
+            c = coef.round(2)
+            tbl(pd.concat([c.head(5), c.tail(5)]).rename("coefficient").to_frame(), hide_index=False)
+            st.caption("Five most negative and five most positive coefficients.")
+        else:
+            st.dataframe(coef.round(2).rename("coefficient").to_frame(), width="stretch", height=340)
     interpret(
         f"Required education is the most important feature ({imp.index[0]} has the highest importance), "
         "followed by salary and a few occupational groups. This matches RQ1 and RQ2. Because education and "
@@ -377,9 +408,10 @@ def section_ml():
 
 def section_states():
     st.header("Optional extension: AI exposure by state")
-    st.plotly_chart(F.state_map(states), width="stretch")
-    st.caption("Figure 12. Employment-weighted mean AI exposure of each state's workforce "
-               "(employment counts from the Kaggle file).")
+    if not REPORT:  # the interactive map does not print well; the bar chart shows the same values
+        st.plotly_chart(F.state_map(states), width="stretch")
+        st.caption("Figure 12. Employment-weighted mean AI exposure of each state's workforce "
+                   "(employment counts from the Kaggle file).")
     show(F.state_bars(states))
     st.caption("Figure 13. The same values as a ranked bar chart.")
     interpret(
@@ -450,6 +482,9 @@ def section_ai():
         "automatically. After reading each answer, I decided whether to **accept**, **modify** or "
         "**reject** the suggestion and recorded why in the decision log below."
     )
+    if REPORT:
+        _ai_log_full()
+        return
     if not key:
         st.warning("No API key found. Add GOOGLE_API_KEY to .streamlit/secrets.toml to use the assistant "
                    "(see README). The decision log below still works.")
@@ -490,9 +525,26 @@ def section_ai():
     else:
         for _, r in log.iterrows():
             with st.expander(f"{r['timestamp']} · {r['step']} · {r['decision']}"):
-                st.markdown(f"**Prompt**\n\n```\n{r['prompt']}\n```")
-                st.markdown("**Gemini's response**\n\n" + str(r["ai_response"]).replace("$", "\\$"))
-                st.markdown(f"**Decision:** {r['decision']}  \n**Justification:** " + str(r["justification"]).replace("$", "\\$"))
+                _log_entry(r)
+
+
+def _log_entry(r):
+    prompt = esc(r["prompt"]).replace("\n", "  \n")
+    st.markdown(f"**Prompt sent to Gemini**  \n{prompt}")
+    st.markdown("**Gemini's response**")
+    st.info(esc(r["ai_response"]))
+    st.markdown(f"**My decision: {r['decision']}**  \n**Justification:** " + esc(r["justification"]))
+
+
+def _ai_log_full():
+    """Printable version: every log entry written out in full."""
+    log = ai.load_log()
+    st.subheader(f"AI decision log ({len(log)} decisions)")
+    if not log.empty:
+        st.markdown("Summary: " + ", ".join(f"{k} {v}" for k, v in log["decision"].value_counts().items()) + ".")
+    for i, (_, r) in enumerate(log.iterrows(), 1):
+        st.markdown(f"#### Decision {i}: {r['step']} ({r['timestamp']})")
+        _log_entry(r)
 
 
 def section_conclusions():
@@ -536,7 +588,12 @@ SECTIONS = {
 st.sidebar.title("Who Is Exposed to Generative AI?")
 st.sidebar.caption("Comparing language-model AI exposure and earlier automation risk across US occupations")
 choice = st.sidebar.radio("Section", list(SECTIONS) + ["Full report (for PDF export)"])
+st.sidebar.caption("PDF: open 'Full report', wait for it to load, then press Ctrl + P → Save as PDF "
+                   "(tick 'Background graphics').")
+st.markdown("<style>@media print { section[data-testid='stSidebar'], header, "
+            "[data-testid='stToolbar'] { display: none !important; } }</style>", unsafe_allow_html=True)
 if choice == "Full report (for PDF export)":
+    REPORT = True
     st.title("Who Is Exposed to Generative AI?")
     st.caption("Comparing language-model AI exposure and earlier automation risk across US occupations")
     for name, fn in SECTIONS.items():
