@@ -1,0 +1,116 @@
+timestamp,step,model,prompt,ai_response,decision,justification
+2026-11-28 10:53,Missing salary values,gemini-4-hydrogen,"Analysis step: Missing salary values
+
+Context from my data:
+Salary missing for 107 of 774 occupations (14%). Missing counts by major group: {'Healthcare Practitioners and Technical': 19, 'Computer and Mathematical': 14, 'Transportation and Material Moving': 11, 'Production': 9, 'Arts, Design, Entertainment, Sports, and Media': 7, 'Life, Physical, and Social Science': 6, 'Educational Instruction and Library': 6, 'Personal Care and Service': 6, 'Construction and Extraction': 6, 'Business and Financial Operations': 4, 'Healthcare Support': 4, 'Management': 3, 'Community and Social Service': 2, 'Food Preparation and Serving': 2, 'Sales and Related': 2, 'Office and Administrative Support': 2, 'Farming, Fishing, and Forestry': 2, 'Legal': 1, 'Installation, Maintenance, and Repair': 1}. Median salary overall $49,140.
+
+My question:
+How should I handle the missing salary values: drop the rows, use the overall median, use the median of the occupation's major group, or another method? What are the risks?","**Recommendation:** Use **multiple imputation** incorporating SOC major group, required-education score, AI exposure score, and automation probability, and compare your findings against a complete-case analysis (dropping the 107 rows) as a sensitivity check. Avoid imputing with the overall median ($49,140), which ignores differences across SOC major groups and flattens variation. Simply dropping the 107 occupations (14%) also risks biasing results because missingness is unevenly concentrated—for instance, 19 in Healthcare Practitioners and Technical and 14 in Computer and Mathematical. If you need a simpler single-value approach, use the **SOC major group median**, though multiple imputation is preferred because it accounts for uncertainty across the imputed values.
+
+**Assumptions:** Multiple imputation relies on the **Missing At Random (MAR)** assumption: once you account for observed variables (SOC major group, required-education score, AI exposure score, and automation probability), the probability that salary is missing is unrelated to the unobserved salary value itself. It also assumes your imputation model correctly specifies the relationships among those variables.
+
+**Risk / Limitation:** The primary risk is **Missing Not At Random (MNAR)** bias: if the 107 occupations are missing salary data specifically because of their unobserved salary levels rather than the observed features, both imputation and dropping rows will yield biased estimates. Additionally, if you choose major-group median imputation instead of multiple imputation, it will artificially reduce variance and understate standard errors.",Modified,"I kept the simpler group-median method instead of multiple imputation, but added Gemini's idea of comparing results with and without the imputed rows (r = 0.498 vs 0.496, almost the same). I did not use AI exposure to impute salary, because that could inflate the salary–AI correlation I am testing. I note in the limitations that median imputation reduces variance."
+2026-11-28 10:55,Salary outliers,gemini-4-hydrogen,"Analysis step: Salary outliers
+
+Context from my data:
+IQR upper fence $133,872; 12 occupations above it, e.g. Chief Executives, Marketing Managers, Computer and Information Systems Managers, Architectural and Engineering Managers, Natural Sciences Managers. Skewness of salary: 1.38; of log salary: 0.35.
+
+My question:
+Should I remove these salary outliers, cap them, or keep them and transform salary? Why?","**Recommendation:** Keep the 12 occupations and use the log-transformed salary.
+
+**Why:** 
+The occupations above the $133,872 fence—such as Chief Executives and specialized managers—represent valid, real-world upper-tail roles rather than measurement errors. Removing or capping them would discard meaningful variation at the top of the pay distribution and could distort comparisons across SOC major occupational groups, required education, and AI exposure. Log-transforming salary retains all 774 occupations while substantially reducing right-skewness from 1.38 to 0.35.
+
+**Assumptions:**
+* The 2021 median salary figures above $133,872 are accurate observations, not data-entry errors.
+* All salary values in the dataset are strictly positive so the logarithm is defined.
+* Evaluating relationships on a multiplicative/percentage scale (log salary) aligns with your research question, and reducing skewness helps satisfy the distributional or linearity assumptions of your statistical models.
+
+**Risk/Limitation:**
+Log-transforming salary shifts interpretation from intuitive raw dollar amounts to percentage or log-unit changes, and high-earning management roles may still act as influential observations if they differ sharply on other variables like required education or AI exposure.",Accepted,"Accepted. I checked that the 12 outliers are real high-paying occupations (e.g. Chief Executives), not errors, and that all salaries are positive (minimum ≈ $24,000), so the log is valid. The log reduced skewness from 1.38 to 0.35. To address the influence risk Gemini mentioned, I also report Spearman correlation, which is rank-based and gives a similar result."
+2026-11-28 10:57,Choice of test for RQ2,gemini-4-hydrogen,"Analysis step: Choice of test for RQ2
+
+Context from my data:
+Comparing AI exposure across 22 major groups; group sizes from 8 to 103; group SDs from 0.24 to 0.84; Levene's test p = 1.52e-10.
+
+My question:
+Which test should I use to compare the group means, and which post-hoc test should follow it?","**Recommendation**
+Use **Welch’s ANOVA** to test for overall differences in mean AI exposure across the 22 major occupational groups, followed by the **Games-Howell post-hoc test** for pairwise comparisons. 
+
+Because Levene’s test strongly rejects equal variances ($p = 1.52 \times 10^{-10}$), group SDs vary widely (0.24 to 0.84), and group sizes are unbalanced (8 to 103), a standard one-way ANOVA and standard post-hoc tests (like Tukey’s HSD) would produce unreliable Type I error rates. Welch’s ANOVA and Games-Howell explicitly account for both unequal variances and unequal sample sizes.
+
+**Assumptions**
+* **Independence:** The occupations are independent observations within and across the 22 SOC major groups.
+* **Continuous outcome:** The standardized AI exposure score is measured on an interval/continuous scale.
+* **Within-group normality:** AI exposure is approximately normally distributed within each group. While Welch’s ANOVA is fairly robust to moderate non-normality, this assumption matters more for your smallest groups (down to $n = 8$).
+
+**Risk / Limitation**
+Comparing all pairs across 22 groups creates a heavy multiple-testing burden. Because the Games-Howell procedure adjusts to control the overall error rate across all pairwise tests, statistical power is substantially reduced—meaning you may fail to detect real differences in mean AI exposure, particularly when comparisons involve the smallest groups (such as $n = 8$).",Accepted,"Accepted. Gemini recommended Welch's ANOVA with the Games-Howell post-hoc test, which matches my data: Levene's test rejected equal variances (p ≈ 1.5 × 10⁻¹⁰) and group sizes range from 8 to 103, so standard ANOVA and Tukey's test would not be reliable. Gemini noted that normality may be a problem in small groups but did not suggest a check, so I also ran the Kruskal-Wallis test, which does not assume normality. It gave the same conclusion (H = 576.3, p < 0.001). Gemini also warned that 231 pairwise comparisons reduce power. Even so, 159 of 231 pairs were significant, so the main pattern was still clear. One limitation is that occupations in the same group are not fully independent, because they share similar skills."
+2026-11-28 10:58,Chi-square threshold (RQ3),gemini-4-hydrogen,"Analysis step: Chi-square threshold (RQ3)
+
+Context from my data:
+Contingency table (n = 685): {'High automation risk (>0.5)': {'Above-average AI exposure': 102, 'Below-average AI exposure': 294}, 'Low automation risk (<=0.5)': {'Above-average AI exposure': 193, 'Below-average AI exposure': 96}}. AI exposure split at 0 (its mean); automation probability split at 0.5.
+
+My question:
+Is splitting the automation probability at 0.5 reasonable for a chi-square test? What should I say about this choice in my report?","**Recommendation:** Yes, splitting the Frey & Osborne (2013) automation probability at 0.5 is reasonable for a chi-square test, as 0.5 is a natural, interpretable probability midpoint (more likely vs. less likely to be automated), just as 0 is the standardized mean for AI exposure. In your report, present this 2×2 test clearly, note that the contingency table covers $n = 685$ of the 774 occupations, and pair it with a continuous analysis (e.g., correlation) as a robustness check. Remember to interpret AI exposure strictly as exposure to language models, not job loss.
+
+**Assumptions:**
+1. **Independence of observations:** Each occupation in the $n = 685$ sample is treated as an independent observation.
+2. **Adequate expected cell counts:** Chi-square validity requires sufficiently large expected frequencies, which is comfortably supported here given the large observed counts in all four cells (102, 294, 193, and 96).
+3. **Meaningful categorization:** Splitting continuous scores at 0.5 and 0 captures the primary substantive distinction without distorting the underlying relationship.
+
+**Risk / Limitation:**
+Dichotomizing continuous variables discards substantial variation within each group and makes results sensitive to the chosen thresholds. For example, occupations near 0.5 (or near 0 for AI exposure) are grouped together with extreme values, which can obscure finer patterns or exaggerate differences right at the cutoff. Note also that $n = 685$ is smaller than the full 774 occupations, so explain the missing cases in your report.",Modified,"Modified. I kept the 0.5 threshold and the Spearman correlation on the full scores, as Gemini suggested. However, Gemini judged the test valid using the observed counts, but the rule applies to expected counts. I checked these: the smallest expected count is 124.5, so the test is valid. Gemini also said the split does not distort the relationship, while also warning that the results depend on the threshold. To test this, I repeated the chi-square test with 0.7, which Frey and Osborne use as their ""high risk"" level. The result was still significant and in the same direction (χ² = 72.0, p < 0.001, Cramér's V = 0.32), so my conclusion does not depend on the cut-off."
+2026-11-28 11:01,Model choice and tuning,gemini-4-hydrogen,"Analysis step: Model choice and tuning
+
+Context from my data:
+Binary target: above-average AI exposure; 774 rows, 47% positive. Features: log salary, education, major group (22 categories), optionally automation probability (missing for 89 rows).
+
+My question:
+Which Random Forest hyperparameters should I tune for this small dataset, and how should I avoid overfitting and data leakage?","**Recommendation**
+With 774 rows and a nearly balanced target (47% positive), tune hyperparameters that restrict tree complexity to prevent overfitting:
+- **`max_depth` and `min_samples_leaf`:** Limit tree depth and require larger leaf sizes so trees do not memorize individual occupations.
+- **`max_features`:** Control the number of features sampled at each split to balance continuous predictors (log salary, education, optional automation probability) against the 22 major occupational groups.
+- **`n_estimators`:** Use enough trees for error rates to stabilize rather than tuning it as a complexity parameter.
+
+To avoid overfitting and data leakage, evaluate with **stratified k-fold cross-validation** (or nested cross-validation if tuning and reporting final performance) to maintain the 47% positive class proportion in every fold. Keep all preprocessing—such as encoding the 22 major groups and imputing the 89 missing automation probability values—strictly inside the cross-validation pipeline so nothing is learned from validation data.
+
+**Assumptions**
+- Occupations behave as independent observations despite sharing SOC major groups.
+- Handling the 89 missing automation probability rows (via in-fold imputation or exclusion) does not introduce systematic bias.
+
+**Risk / Limitation**
+With 774 rows, encoding 22 major occupational groups creates many sparse indicators relative to sample size, which can encourage overfitting to group identity over salary or education; furthermore, dropping the 89 rows missing automation probability reduces an already small dataset.",Modified,"Modified. I followed Gemini's main advice: I tuned max_depth and min_samples_leaf with stratified 5-fold cross-validation and kept all preprocessing inside a scikit-learn pipeline to avoid leakage. Instead of nested CV, I kept a separate 20% test set that is used only once for the final evaluation, which serves the same purpose. I did not tune max_features, to keep the grid small for only 774 occupations. I rejected the idea of imputing the 89 missing automation probabilities, because the 2013 study never scored those jobs, so any value would be invented. Instead, I compared models with and without automation probability on the same matched jobs. Gemini's concern about overfitting to the 22 groups did not appear in my results: feature importance shows education and salary are the most important features."
+2026-11-28 11:06,Interpreting the results,gemini-4-hydrogen,"Analysis step: Interpreting the results
+
+Context from my data:
+RQ1: r(AI, log salary) = 0.50; rho(AI, education) = 0.77. RQ2: Welch F = 157.0, eta^2 = 0.75. RQ3: rho(AI, automation) = -0.37, Cramer's V = 0.41.
+
+My question:
+Explain these results for a non-technical reader in 4-5 sentences, without claiming causation or job loss.","**Plain-Language Summary (4 sentences)**
+Across 774 US occupations, jobs with higher exposure to language-model AI tend to have higher 2021 median salaries (a moderate positive link of 0.50) and require more education (a strong link of 0.77). AI exposure also differs sharply across broad occupational groups (Welch F = 157.0), with a job's major category accounting for 75% of the variation in exposure scores (eta-squared = 0.75). Conversely, occupations more exposed to language-model AI tend to have lower 2013 automation probability scores (a negative link of -0.37), alongside a moderate association across the grouped categories in that comparison (Cramer's V = 0.41). Taken together, these findings show that language-model AI overlaps most with higher-education, higher-paying fields rather than historically automated work—though these patterns are purely descriptive and do not prove causation or imply job loss.
+
+**Recommendation**
+When presenting this to a non-technical audience, replace the statistical labels in parentheses with plain descriptions of strength (e.g., ""moderate"" or ""strong"") and clarify which specific categories Cramer's V = 0.41 compares.
+
+**Assumptions**
+This interpretation assumes the Felten, Raj & Seamans (2023) and Frey & Osborne (2013) scores, 2021 salaries, and education ratings validly measure these 774 occupations, and that the statistical tests accurately capture linear/monotonic trends and group differences across independent occupational categories.
+
+**Risk / Limitation**
+Combining 2013 automation estimates, 2021 salaries, and 2023 AI exposure scores introduces a time-gap limitation, and readers may still misinterpret ""AI exposure"" as workforce displacement unless explicitly cautioned otherwise.",Modified,"Gemini's numbers were all correct when I checked them against my results, and I kept its main message: AI exposure is highest in jobs that need more education and pay more, and it follows the opposite pattern to earlier automation risk. However, Gemini recommended plain language but still used statistical terms like ""Welch F"" and ""eta-squared"", so I removed them in my conclusions. I also corrected ""historically automated work"": Frey and Osborne gave estimated probabilities, not actual automation, so I wrote ""jobs that earlier research judged likely to be automated"". Finally, I added that high exposure may mean AI assists workers rather than replaces them, because this is important for not over-interpreting the results."
+2026-11-28 11:39,Salary missing not at random (follow-up),gemini-4-hydrogen,"Analysis step: Salary missing not at random (follow-up)
+
+Context from my data:
+After choosing group-median imputation, I found that all physicians and surgeons (e.g. Surgeons, Anesthesiologists, Psychiatrists) have no 2021 salary. In the 2016 BLS file their wages are marked '#', which BLS uses for wages at or above its $208,000 reporting cap. The group median would give them about $76,400. The Kaggle download also has 2016 BLS medians for 102 of the 107 occupations with a missing 2021 salary; the typical 2016-2021 wage growth among matched jobs is x1.135.
+
+My question:
+Is it better to fill the missing 2021 salaries with the 2016 median times wage growth, setting jobs above the cap to $208,000, and use the group median only for the rest? What are the risks?","**Recommendation:**
+Yes, your proposed approach is much better than relying solely on group-median imputation. Assigning ~$76,400 to physicians and surgeons creates severe error because their 2021 salaries are missing not at random due to BLS reporting caps. Scaling the 102 available 2016 medians by 1.135, setting top-coded (""#"") jobs to $208,000, and using the SOC group median only for the remaining occupations without 2016 data yields far more accurate salary estimates.
+
+**Assumptions:**
+* **Uniform wage growth:** The 102 occupations missing 2021 salaries experienced roughly the same 2016–2021 wage growth (x1.135) as the matched occupations.
+* **Cross-year comparability:** The 2016 BLS occupational classifications match the 2021 dataset consistently.
+* **Representativeness for the rest:** The few occupations missing both 2021 and 2016 salaries are adequately approximated by their SOC major group medians.
+
+**Risk / Limitation:**
+Setting ""#"" jobs to $208,000 still understates their true 2021 salaries, because ""#"" indicates wages *at or above* $208,000 in 2016 and applying $208,000 ignores any 2016–2021 wage growth. This artificial ceiling truncates the upper tail of the salary distribution and can distort downstream correlations or regressions involving salary (such as its relationship with AI exposure or required education). Consider flagging imputed and top-coded observations to check sensitivity in your models.",Accepted,"After my first decision, I found that all physicians and surgeons had missing salaries because BLS hides wages above its $208,000 cap, so the group median would have given them about $76,400. Gemini agreed that using the 2016 BLS median times wage growth is better. I checked its main risk, that $208,000 understates the true salaries: the correlation with observed salaries only (r = 0.50) is close to the result with all occupations (r = 0.48), and the rank-based Spearman correlation (ρ = 0.49) is barely affected because these jobs stay at the top. I already flag every filled value and record how it was filled. I note the uniform wage growth assumption as a limitation."
