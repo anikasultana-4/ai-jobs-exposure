@@ -108,7 +108,8 @@ def section_overview():
         "| Language-model AI exposure score; 2021 salary; required education | 774 / 831 / 773 |\n"
         "| [Kaggle: Occupation, Salary and Likelihood of Automation]"
         "(https://www.kaggle.com/datasets/andrewmvd/occupation-salary-and-likelihood-of-automation) "
-        "(based on Frey & Osborne, 2013) | Automation probability; employment by state | 702 |"
+        "(based on Frey & Osborne, 2013) | Automation probability; employment by state; 2016 BLS wages "
+        "(used only to fill missing 2021 salaries) | 702 / 820 |"
     )
     c1, c2, c3, c4 = st.columns(4)
     c1.metric("Occupations", len(df))
@@ -565,6 +566,13 @@ def section_conclusions():
         "accuracy; Random Forest does not clearly improve on it.\n\n"
         "**Answer to the main question:** generative AI exposure follows almost the opposite pattern to "
         "earlier automation risk. It is concentrated in higher-paid, more educated occupations.\n\n"
+        "**Changes from the proposal.** (1) The proposal planned to fill missing salaries with the major-group "
+        "median. During cleaning I found that salary is missing not at random (physicians and surgeons are "
+        "above the BLS reporting cap), so I used 2016 BLS wages from the same Kaggle download first and the "
+        "group median only as a last step (see Data Cleaning and AI decision 7). (2) I added robustness checks "
+        "that were not in the proposal: Kruskal-Wallis for RQ2, a 0.7 threshold for the chi-square test in RQ3, "
+        "and a top-quartile target for the models. (3) The optional state-level analysis was completed. "
+        "All other parts follow the proposal.\n\n"
         "**Limitations.** Exposure measures what AI *could* do, not actual adoption or job losses; high "
         "exposure may mean AI helps workers rather than replaces them. The sources come from different years "
         "(2013, 2021, 2023) and 89 occupations could not be matched to the automation data. Salaries were "
