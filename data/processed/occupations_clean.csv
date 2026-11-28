@@ -1,0 +1,775 @@
+soc,occupation,group_code,major_group,ai_exposure,high_ai,median_salary,mean_salary,log_median_salary,education,automation_prob,high_automation,median_salary_k_imputed,salary_source,mean_salary_k_imputed,education_imputed,salary_outlier
+11-1011,Chief Executives,11,Management,1.308912,1,179520.0,213020.0,12.098041901316469,7.23005,0.015,0,0,Observed 2021,0,0,1
+11-1021,General and Operations Managers,11,Management,0.6776147,1,97970.0,115250.0,11.492416588338688,4.916,0.16,0,0,Observed 2021,0,0,0
+11-2011,Advertising and Promotions Managers,11,Management,1.217224,1,127150.0,142860.0,11.753122770850267,5.2070003,0.039,0,0,Observed 2021,0,0,0
+11-2021,Marketing Managers,11,Management,1.203774,1,135030.0,153440.0,11.813252254955088,6.6805,0.014,0,0,Observed 2021,0,0,1
+11-2022,Sales Managers,11,Management,1.293821,1,127490.0,142390.0,11.755793209132168,6.0442,0.013,0,0,Observed 2021,0,0,0
+11-2031,Public Relations and Fundraising Managers,11,Management,1.382948,1,121831.56434878752,116515.0,11.710394749689454,6.103,0.015,0,1,2016 BLS median x wage growth,1,0,0
+11-3011,Administrative Services Managers,11,Management,0.7681937,1,102226.35454349902,116515.0,11.534944795753995,3.9636,0.73,1,1,2016 BLS median x wage growth,1,0,0
+11-3021,Computer and Information Systems Managers,11,Management,0.9450699,1,159010.0,162930.0,11.976722372306442,5.5503,0.035,0,0,Observed 2021,0,0,1
+11-3031,Financial Managers,11,Management,1.294551,1,131710.0,153460.0,11.788357814993093,6.2532997,0.069,0,0,Observed 2021,0,0,0
+11-3051,Industrial Production Managers,11,Management,0.3542972,1,103150.0,117780.0,11.543939518499398,4.9051833,0.03,0,0,Observed 2021,0,0,0
+11-3061,Purchasing Managers,11,Management,1.393102,1,127150.0,134590.0,11.753122770850267,6.15,0.03,0,0,Observed 2021,0,0,0
+11-3071,"Transportation, Storage, and Distribution Managers",11,Management,0.9045479,1,98230.0,105580.0,11.495066946668915,5.054333,0.59,1,0,Observed 2021,0,0,0
+11-3111,Compensation and Benefits Managers,11,Management,1.466744,1,127530.0,139470.0,11.756106910020945,6.3334,0.96,1,0,Observed 2021,0,0,0
+11-3121,Human Resources Managers,11,Management,1.359222,1,126230.0,136590.0,11.745860918746907,6.3051,0.0055,0,0,Observed 2021,0,0,0
+11-3131,Training and Development Managers,11,Management,1.336838,1,120130.0,128800.00000000001,11.69632976871542,6.6283,0.0063,0,0,Observed 2021,0,0,0
+11-9013,"Farmers, Ranchers, and Other Agricultural Managers",11,Management,-0.1584996,0,73060.0,78440.0,11.199036300349274,4.4200335,0.047,0,0,Observed 2021,0,0,0
+11-9021,Construction Managers,11,Management,0.6361951,1,98890.0,108210.0,11.501763400264036,5.68,0.071,0,0,Observed 2021,0,0,0
+11-9031,"Education Administrators, Preschool and Childcare Center/Program",11,Management,0.9671877,1,47310.0,53800.0,10.764476968625194,4.1391997,0.015,0,0,Observed 2021,0,0,0
+11-9032,"Education Administrators, Elementary and Secondary School",11,Management,1.199449,1,98420.0,102650.0,11.49699931441997,7.8223,0.0046,0,0,Observed 2021,0,0,0
+11-9033,"Education Administrators, Postsecondary",11,Management,1.544923,1,96910.0,111260.0,11.481537991728596,9.2528,0.01,0,0,Observed 2021,0,0,0
+11-9039,"Education Administrators, All Other",11,Management,0.6278906,1,90560.0,94730.0,11.41376789343701,7.0649004,,,0,Observed 2021,0,0,0
+11-9041,Architectural and Engineering Managers,11,Management,0.647411,1,152350.0,158970.0,11.933935784413855,6.5979,0.017,0,0,Observed 2021,0,0,1
+11-9051,Food Service Managers,11,Management,0.0614931,1,59440.0,63970.0,10.99272267939164,2.5406,0.083,0,0,Observed 2021,0,0,0
+11-9061,Funeral Service Managers,11,Management,0.336732,1,83813.12333088876,116515.0,11.336344877203105,5.7125,,,1,2016 BLS median x wage growth,1,0,0
+11-9071,Gaming Managers,11,Management,0.7192592,1,76910.0,89190.0,11.2503911860511,3.6848,0.091,0,0,Observed 2021,0,0,0
+11-9081,Lodging Managers,11,Management,0.4639851,1,59430.0,67770.0,10.992554428360707,4.8903,0.0039,0,0,Observed 2021,0,0,0
+11-9111,Medical and Health Services Managers,11,Management,1.314992,1,101340.0,119840.0,11.526236479029901,6.077,0.0073,0,0,Observed 2021,0,0,0
+11-9121,Natural Sciences Managers,11,Management,1.241343,1,137900.0,156110.0,11.834284063781393,7.0196,0.018,0,0,Observed 2021,0,0,1
+11-9131,Postmasters and Mail Superintendents,11,Management,0.8657041,1,80250.0,81820.0,11.292902040992262,3.0264,0.75,1,0,Observed 2021,0,0,0
+11-9141,"Property, Real Estate, and Community Association Managers",11,Management,1.214595,1,59230.0,70030.0,10.98918344927101,5.04,0.81,1,0,Observed 2021,0,0,0
+11-9151,Social and Community Service Managers,11,Management,1.225244,1,74000.0,76790.0,11.211820372186306,6.3066998,0.0067,0,0,Observed 2021,0,0,0
+11-9161,Emergency Management Directors,11,Management,0.901037,1,76730.0,84800.0,11.24804804517171,6.12,0.003,0,0,Observed 2021,0,0,0
+11-9199,"Managers, All Other",11,Management,0.9099647,1,124650.0,129710.00000000001,11.733265088951704,6.1299,0.25,0,0,Observed 2021,0,0,0
+13-1011,"Agents and Business Managers of Artists, Performers, and Athletes",13,Business and Financial Operations,1.247628,1,78410.0,116410.0,11.269706749224968,5.2309003,0.24,0,0,Observed 2021,0,0,0
+13-1021,"Buyers and Purchasing Agents, Farm Products",13,Business and Financial Operations,0.736816,1,66330.77063827483,76574.99999999999,11.102409180698377,5.4674997,0.87,1,1,2016 BLS median x wage growth,1,0,0
+13-1022,"Wholesale and Retail Buyers, Except Farm Products",13,Business and Financial Operations,0.7911764,1,60552.512508053725,76574.99999999999,11.011266242885899,3.9401999,0.29,0,1,2016 BLS median x wage growth,1,0,0
+13-1023,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",13,Business and Financial Operations,1.495701,1,71859.28087288716,76574.99999999999,11.182465053282161,5.6961,0.77,1,1,2016 BLS median x wage growth,1,0,0
+13-1031,"Claims Adjusters, Examiners, and Investigators",13,Business and Financial Operations,1.106198,1,65080.0,70960.0,11.083372561332974,5.14325,0.98,1,0,Observed 2021,0,0,0
+13-1032,"Insurance Appraisers, Auto Damage",13,Business and Financial Operations,0.5820833,1,62680.0,68180.0,11.045797696469958,3.4155,0.98,1,0,Observed 2021,0,0,0
+13-1041,Compliance Officers,13,Business and Financial Operations,0.5718207,1,71650.0,75810.0,11.179548433256318,5.49655,0.08,0,0,Observed 2021,0,0,0
+13-1051,Cost Estimators,13,Business and Financial Operations,1.13408,1,65170.0,73740.0,11.084754519326426,5.864,0.57,1,0,Observed 2021,0,0,0
+13-1071,Human Resources Specialists,13,Business and Financial Operations,1.557472,1,62290.0,70720.0,11.03955617824819,5.7669997,,,0,Observed 2021,0,0,0
+13-1074,Farm Labor Contractors,13,Business and Financial Operations,-0.4044011,0,47770.0,54400.0,10.774153106384007,1.7107999,0.97,1,0,Observed 2021,0,0,0
+13-1075,Labor Relations Specialists,13,Business and Financial Operations,1.431411,1,77010.0,77070.0,11.251690562533296,5.9,,,0,Observed 2021,0,0,0
+13-1081,Logisticians,13,Business and Financial Operations,1.081353,1,77030.0,79230.0,11.251950235347012,5.7671,0.012,0,0,Observed 2021,0,0,0
+13-1111,Management Analysts,13,Business and Financial Operations,1.547557,1,93000.0,100530.0,11.440354772135393,7.1539,0.13,0,0,Observed 2021,0,0,0
+13-1121,"Meeting, Convention, and Event Planners",13,Business and Financial Operations,0.5130678,1,49470.0,57850.0,10.809121704221754,4.6675,0.037,0,0,Observed 2021,0,0,0
+13-1131,Fundraisers,13,Business and Financial Operations,1.404691,1,60660.0,64870.00000000001,11.013039781242572,5.9056,,,0,Observed 2021,0,0,0
+13-1141,"Compensation, Benefits, and Job Analysis Specialists",13,Business and Financial Operations,1.361838,1,64120.00000000001,73810.0,11.06851160672349,5.3922,0.47,0,0,Observed 2021,0,0,0
+13-1151,Training and Development Specialists,13,Business and Financial Operations,1.322911,1,61570.0,67620.0,11.027930017905256,6.3339,0.014,0,0,Observed 2021,0,0,0
+13-1161,Market Research Analysts and Marketing Specialists,13,Business and Financial Operations,1.356259,1,63920.0,76080.0,11.065387580440156,6.8261,0.61,1,0,Observed 2021,0,0,0
+13-1199,"Business Operations Specialists, All Other",13,Business and Financial Operations,0.92503,1,74670.0,79240.0,11.220833684029747,4.9577,0.23,0,0,Observed 2021,0,0,0
+13-2011,Accountants and Auditors,13,Business and Financial Operations,1.214001,1,77250.0,83980.0,11.254802194759993,6.04665,0.94,1,0,Observed 2021,0,0,0
+13-2021,Appraisers and Assessors of Real Estate,13,Business and Financial Operations,0.6279358,1,58861.03812415796,76574.99999999999,10.982934658807567,4.4165,0.9,1,1,2016 BLS median x wage growth,1,0,0
+13-2031,Budget Analysts,13,Business and Financial Operations,1.299968,1,79940.0,84240.0,11.289031632265315,5.6932,0.94,1,0,Observed 2021,0,0,0
+13-2041,Credit Analysts,13,Business and Financial Operations,1.092495,1,77440.0,88030.0,11.257258721950459,5.1669,0.98,1,0,Observed 2021,0,0,0
+13-2051,Financial Analysts,13,Business and Financial Operations,1.272825,1,91580.0,103020.0,11.424968186211087,6.6944,0.23,0,0,Observed 2021,0,0,0
+13-2052,Personal Financial Advisors,13,Business and Financial Operations,1.395742,1,94170.0,119960.0,11.452856938504109,6.5707,0.58,1,0,Observed 2021,0,0,0
+13-2053,Insurance Underwriters,13,Business and Financial Operations,1.261974,1,76390.0,79940.0,11.243607076535405,5.3999,0.99,1,0,Observed 2021,0,0,0
+13-2061,Financial Examiners,13,Business and Financial Operations,1.357634,1,81410.0,96180.0,11.307253394568024,6.2,0.17,0,0,Observed 2021,0,0,0
+13-2071,Credit Counselors,13,Business and Financial Operations,1.355321,1,47580.0,50430.0,10.770167783856948,4.18885,0.04,0,0,Observed 2021,0,0,0
+13-2072,Loan Officers,13,Business and Financial Operations,1.477458,1,63380.0,80570.0,11.05690363324491,4.1355,0.98,1,0,Observed 2021,0,0,0
+13-2081,"Tax Examiners and Collectors, and Revenue Agents",13,Business and Financial Operations,1.253237,1,56780.0,63200.0,10.946939430026962,4.5513,0.93,1,0,Observed 2021,0,0,0
+13-2082,Tax Preparers,13,Business and Financial Operations,1.143748,1,46290.0,51080.0,10.742681234025316,4.3,0.99,1,0,Observed 2021,0,0,0
+13-2099,"Financial Specialists, All Other",13,Business and Financial Operations,1.252594,1,73240.0,80370.0,11.201496998788446,6.883567,0.33,0,0,Observed 2021,0,0,0
+15-1111,Computer and Information Research Scientists,15,Computer and Mathematical,0.968235,1,126962.74838584043,105940.0,11.751649002617532,8.0258,0.015,0,1,2016 BLS median x wage growth,1,0,0
+15-1121,Computer Systems Analysts,15,Computer and Mathematical,1.045816,1,99013.68843180439,105940.0,11.503013386546652,6.4007,0.0065,0,1,2016 BLS median x wage growth,1,0,0
+15-1122,Information Security Analysts,15,Computer and Mathematical,1.044709,1,105121.15969714614,105940.0,11.562868865784164,5.8975,,,1,2016 BLS median x wage growth,1,0,0
+15-1131,Computer Programmers,15,Computer and Mathematical,1.024722,1,90635.78175183745,105940.0,11.41460435613524,5.8687,0.48,0,1,2016 BLS median x wage growth,1,0,0
+15-1132,"Software Developers, Applications",15,Computer and Mathematical,0.8815646,1,113612.58814784433,105940.0,11.640549590290686,6.2388,0.042,0,1,2016 BLS median x wage growth,1,0,0
+15-1133,"Software Developers, Systems Software",15,Computer and Mathematical,1.165808,1,121309.36420342373,105940.0,11.706099290661657,6.2823,0.13,0,1,2016 BLS median x wage growth,1,0,0
+15-1134,Web Developers,15,Computer and Mathematical,0.7887872,1,75071.9469845818,105940.0,11.226202225818602,4.7504,,,1,2016 BLS median x wage growth,1,0,0
+15-1141,Database Administrators,15,Computer and Mathematical,0.9959827,1,96436.7442362048,105940.0,11.476642572249972,6.4392996,0.03,0,1,2016 BLS median x wage growth,1,0,0
+15-1142,Network and Computer Systems Administrators,15,Computer and Mathematical,0.4749538,1,90476.85127281368,105940.0,11.4128493099282,5.5811,0.03,0,1,2016 BLS median x wage growth,1,0,0
+15-1143,Computer Network Architects,15,Computer and Mathematical,0.4954185,1,114895.38415710758,105940.0,11.651777290332841,5.9351997,,,1,2016 BLS median x wage growth,1,0,0
+15-1151,Computer User Support Specialists,15,Computer and Mathematical,0.3261741,1,56068.40256416898,105940.0,10.934327698684564,4.2432,,,1,2016 BLS median x wage growth,1,0,0
+15-1152,Computer Network Support Specialists,15,Computer and Mathematical,0.6566319,1,71144.09371728022,105940.0,11.172462588368615,5.1009,,,1,2016 BLS median x wage growth,1,0,0
+15-1199,"Computer Occupations, All Other",15,Computer and Mathematical,1.043586,1,98207.68385961244,105940.0,11.494839738324314,5.928175,,,1,2016 BLS median x wage growth,1,0,0
+15-2011,Actuaries,15,Computer and Mathematical,1.199589,1,105900.0,125300.0,11.570250531589497,6.75,0.21,0,0,Observed 2021,0,0,0
+15-2021,Mathematicians,15,Computer and Mathematical,1.166233,1,108100.0,112430.0,11.590812003627299,8.7491,0.047,0,0,Observed 2021,0,0,0
+15-2031,Operations Research Analysts,15,Computer and Mathematical,1.233633,1,82360.0,95830.0,11.318855161141725,7.3999996,0.035,0,0,Observed 2021,0,0,0
+15-2041,Statisticians,15,Computer and Mathematical,1.243257,1,95570.0,99450.0,11.467614242260225,7.9333334,0.22,0,0,Observed 2021,0,0,0
+15-2091,Mathematical Technicians,15,Computer and Mathematical,0.438215,1,56374.91134514338,105940.0,10.939779504212051,6.2388,0.99,1,1,2016 BLS median x wage growth,1,1,0
+17-1011,"Architects, Except Landscape and Naval",17,Architecture and Engineering,0.6103589,1,80180.0,91900.0,11.292029386196498,7.1479,0.018,0,0,Observed 2021,0,0,0
+17-1012,Landscape Architects,17,Architecture and Engineering,0.8363757,1,67950.0,74980.0,11.12652741957929,6.3207,0.045,0,0,Observed 2021,0,0,0
+17-1021,Cartographers and Photogrammetrists,17,Architecture and Engineering,0.4723189,1,68900.0,73510.0,11.14041145700175,4.8386,0.88,1,0,Observed 2021,0,0,0
+17-1022,Surveyors,17,Architecture and Engineering,-0.121288,0,61600.0,68880.0,11.02841714952161,5.40345,0.38,0,0,Observed 2021,0,0,0
+17-2011,Aerospace Engineers,17,Architecture and Engineering,1.11685,1,122270.0,122970.0,11.713986993138235,6.5907,0.017,0,0,Observed 2021,0,0,0
+17-2021,Agricultural Engineers,17,Architecture and Engineering,0.6895172,1,82640.0,87350.0,11.32224910379352,6.7307,0.49,0,0,Observed 2021,0,0,0
+17-2031,Biomedical Engineers,17,Architecture and Engineering,0.7338057,1,97410.0,101020.0,11.486684153765001,7.367,0.037,0,0,Observed 2021,0,0,0
+17-2041,Chemical Engineers,17,Architecture and Engineering,0.9060193,1,105550.0,121840.0,11.566940053276467,6.6363,0.017,0,0,Observed 2021,0,0,0
+17-2051,Civil Engineers,17,Architecture and Engineering,0.9267973,1,88050.0,95490.0,11.385660113924352,6.7653,0.019,0,0,Observed 2021,0,0,0
+17-2061,Computer Hardware Engineers,17,Architecture and Engineering,0.9768626,1,128169.99999999999,136230.0,11.761112786723869,6.7729,0.22,0,0,Observed 2021,0,0,0
+17-2071,Electrical Engineers,17,Architecture and Engineering,0.901124,1,100420.0,107890.0,11.517116669588697,6.3676,0.1,0,0,Observed 2021,0,0,0
+17-2072,"Electronics Engineers, Except Computer",17,Architecture and Engineering,0.4569179,1,104820.0,115490.0,11.559999872356157,5.8294,0.025,0,0,Observed 2021,0,0,0
+17-2081,Environmental Engineers,17,Architecture and Engineering,1.043951,1,96820.0,100220.0,11.480608863493686,6.84995,0.018,0,0,Observed 2021,0,0,0
+17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",17,Architecture and Engineering,0.7644105,1,99040.0,99700.0,11.503279087918424,5.965,0.028,0,0,Observed 2021,0,0,0
+17-2112,Industrial Engineers,17,Architecture and Engineering,0.9050576,1,95300.0,95200.0,11.464785089642293,6.6805,0.029,0,0,Observed 2021,0,0,0
+17-2121,Marine Engineers and Naval Architects,17,Architecture and Engineering,0.3434475,1,93370.0,97820.0,11.444325373477971,6.35935,0.01,0,0,Observed 2021,0,0,0
+17-2131,Materials Engineers,17,Architecture and Engineering,0.7804771,1,98300.0,101950.0,11.495779306135258,7.3071003,0.021,0,0,Observed 2021,0,0,0
+17-2141,Mechanical Engineers,17,Architecture and Engineering,0.6780269,1,95300.0,97000.0,11.464785089642293,6.7109,0.011,0,0,Observed 2021,0,0,0
+17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers",17,Architecture and Engineering,1.031417,1,97090.0,100450.0,11.483393662364191,6.2073,0.14,0,0,Observed 2021,0,0,0
+17-2161,Nuclear Engineers,17,Architecture and Engineering,1.07307,1,120380.0,121760.0,11.698408685101763,6.0742,0.07,0,0,Observed 2021,0,0,0
+17-2171,Petroleum Engineers,17,Architecture and Engineering,1.03314,1,130850.0,145720.0,11.781806907958291,6.1619,0.16,0,0,Observed 2021,0,0,0
+17-2199,"Engineers, All Other",17,Architecture and Engineering,0.5808077,1,100640.0,107800.0,11.519305071934268,6.7529454,0.014,0,0,Observed 2021,0,0,0
+17-3011,Architectural and Civil Drafters,17,Architecture and Engineering,0.5538733,1,60340.0,60620.0,11.007750512713052,5.5008497,0.52,1,0,Observed 2021,0,0,0
+17-3012,Electrical and Electronics Drafters,17,Architecture and Engineering,0.675525,1,61510.0,67090.0,11.026955042202413,4.1925,0.81,1,0,Observed 2021,0,0,0
+17-3013,Mechanical Drafters,17,Architecture and Engineering,0.3818422,1,60200.0,62650.0,11.005427631296913,5.069,0.68,1,0,Observed 2021,0,0,0
+17-3021,Aerospace Engineering and Operations Technicians,17,Architecture and Engineering,0.2007942,1,73580.0,73510.0,11.206128528658766,3.7039,0.48,0,0,Observed 2021,0,0,0
+17-3022,Civil Engineering Technicians,17,Architecture and Engineering,0.5532153,1,58320.0,58000.0,10.97370036668254,4.2276,0.75,1,0,Observed 2021,0,0,0
+17-3023,Electrical and Electronic Engineering Technicians,17,Architecture and Engineering,0.0780005,1,63640.0,69070.0,11.060997482451723,4.2400503,0.84,1,0,Observed 2021,0,0,0
+17-3024,Electro-Mechanical Technicians,17,Architecture and Engineering,-0.5684535,0,60360.0,63880.0,11.008081912881785,4.2353,0.81,1,0,Observed 2021,0,0,0
+17-3025,Environmental Engineering Technicians,17,Architecture and Engineering,-0.1238053,0,48390.0,56590.0,10.787048459787364,5.2409,0.25,0,0,Observed 2021,0,0,0
+17-3026,Industrial Engineering Technicians,17,Architecture and Engineering,0.3474347,1,60220.0,61230.0,11.005759802035724,4.0063,0.03,0,0,Observed 2021,0,0,0
+17-3027,Mechanical Engineering Technicians,17,Architecture and Engineering,-0.273681,0,60460.0,63390.0,11.00973726833345,5.0297003,0.38,0,0,Observed 2021,0,0,0
+17-3029,"Engineering Technicians, Except Drafters, All Other",17,Architecture and Engineering,-0.0792918,0,61950.0,68290.0,11.034082887057288,5.318909,0.24,0,0,Observed 2021,0,0,0
+17-3031,Surveying and Mapping Technicians,17,Architecture and Engineering,-0.2902489,0,46910.0,49810.0,10.755986151322503,4.33985,0.96,1,0,Observed 2021,0,0,0
+19-1011,Animal Scientists,19,"Life, Physical, and Social Science",0.9717278,1,65090.0,80390.0,11.083526206566432,9.5927,0.061,0,0,Observed 2021,0,0,0
+19-1012,Food Scientists and Technologists,19,"Life, Physical, and Social Science",0.5725463,1,78340.0,84150.0,11.268813607219823,6.8076,0.077,0,0,Observed 2021,0,0,0
+19-1013,Soil and Plant Scientists,19,"Life, Physical, and Social Science",0.6091695,1,66750.0,76290.0,11.108709576262497,9.6286,0.021,0,0,Observed 2021,0,0,0
+19-1020,Biologists,19,"Life, Physical, and Social Science",0.6616595,1,79045.0,87820.0,11.277772589530288,7.2625,,,1,Major-group median,1,0,0
+19-1021,Biochemists and Biophysicists,19,"Life, Physical, and Social Science",0.7935216,1,102270.0,113460.0,11.535371653800059,10.1828,0.027,0,0,Observed 2021,0,0,0
+19-1022,Microbiologists,19,"Life, Physical, and Social Science",0.4742087,1,79260.0,87820.0,11.280488866744426,7.2618003,0.012,0,0,Observed 2021,0,0,0
+19-1023,Zoologists and Wildlife Biologists,19,"Life, Physical, and Social Science",0.3266713,1,64650.00000000001,70300.0,11.076743384200004,7.5015,0.3,0,0,Observed 2021,0,0,0
+19-1029,"Biological Scientists, All Other",19,"Life, Physical, and Social Science",0.8829154,1,82530.0,90010.0,11.32091714258673,9.688666,0.015,0,0,Observed 2021,0,0,0
+19-1031,Conservation Scientists,19,"Life, Physical, and Social Science",0.0744339,1,63750.0,68230.0,11.062724463020672,5.9551,0.016,0,0,Observed 2021,0,0,0
+19-1032,Foresters,19,"Life, Physical, and Social Science",-0.1960901,0,64110.0,67710.0,11.068355636981304,5.6608,0.0081,0,0,Observed 2021,0,0,0
+19-1041,Epidemiologists,19,"Life, Physical, and Social Science",1.284233,1,78830.0,86740.0,11.275048914053954,8.8666,0.2,0,0,Observed 2021,0,0,0
+19-1042,"Medical Scientists, Except Epidemiologists",19,"Life, Physical, and Social Science",1.167239,1,95310.0,104050.0,11.46489001593167,10.5892,0.0045,0,0,Observed 2021,0,0,0
+19-2011,Astronomers,19,"Life, Physical, and Social Science",1.034772,1,128160.0,139410.0,11.761034762302186,11.3334,0.041,0,0,Observed 2021,0,0,0
+19-2012,Physicists,19,"Life, Physical, and Social Science",1.096606,1,152430.0,151580.0,11.934460753255888,9.2343,0.1,0,0,Observed 2021,0,0,1
+19-2021,Atmospheric and Space Scientists,19,"Life, Physical, and Social Science",1.259493,1,94570.0,96880.0,11.457095580009558,7.25,0.67,1,0,Observed 2021,0,0,0
+19-2031,Chemists,19,"Life, Physical, and Social Science",0.3266484,1,79430.0,89130.0,11.282631409627177,6.1569,0.1,0,0,Observed 2021,0,0,0
+19-2032,Materials Scientists,19,"Life, Physical, and Social Science",0.7858083,1,100090.0,104790.0,11.513825060213065,8.4783,0.021,0,0,Observed 2021,0,0,0
+19-2041,"Environmental Scientists and Specialists, Including Health",19,"Life, Physical, and Social Science",0.8702797,1,76530.0,81240.0,11.245438099803966,7.6303253,0.033,0,0,Observed 2021,0,0,0
+19-2042,"Geoscientists, Except Hydrologists and Geographers",19,"Life, Physical, and Social Science",0.5673001,1,83680.0,103550.0,11.33475527929875,7.5426,0.63,1,0,Observed 2021,0,0,0
+19-2043,Hydrologists,19,"Life, Physical, and Social Science",0.5548691,1,84030.0,94780.0,11.338929156922264,7.3479004,0.014,0,0,Observed 2021,0,0,0
+19-2099,"Physical Scientists, All Other",19,"Life, Physical, and Social Science",0.9125224,1,104100.0,113220.0,11.553107254603061,8.3563,0.43,0,0,Observed 2021,0,0,0
+19-3011,Economists,19,"Life, Physical, and Social Science",1.330122,1,105630.0,120830.0,11.567697700817208,9.86065,0.43,0,0,Observed 2021,0,0,0
+19-3022,Survey Researchers,19,"Life, Physical, and Social Science",1.278523,1,59740.0,64690.0,10.9977570917701,7.3761,0.23,0,0,Observed 2021,0,0,0
+19-3031,"Clinical, Counseling, and School Psychologists",19,"Life, Physical, and Social Science",1.626016,1,83177.40141479371,87820.0,11.328730972303903,9.9311,0.0047,0,1,2016 BLS median x wage growth,1,0,0
+19-3032,Industrial-Organizational Psychologists,19,"Life, Physical, and Social Science",1.427002,1,105310.0,113320.0,11.564663660374643,9.6452,0.012,0,0,Observed 2021,0,0,0
+19-3039,"Psychologists, All Other",19,"Life, Physical, and Social Science",1.329938,1,102900.0,98010.0,11.541512921822141,11.9230995,0.0043,0,0,Observed 2021,0,0,0
+19-3041,Sociologists,19,"Life, Physical, and Social Science",1.747498,1,92910.0,96260.0,11.439386561635358,10.3181,0.059,0,0,Observed 2021,0,0,0
+19-3051,Urban and Regional Planners,19,"Life, Physical, and Social Science",1.07547,1,78500.0,81310.0,11.2708539037705,8.1122,0.13,0,0,Observed 2021,0,0,0
+19-3091,Anthropologists and Archeologists,19,"Life, Physical, and Social Science",0.7388214,1,61910.0,66800.0,11.033436996513277,9.3318,0.0077,0,0,Observed 2021,0,0,0
+19-3092,Geographers,19,"Life, Physical, and Social Science",1.363147,1,85220.0,86740.0,11.352991427053903,7.7826,0.25,0,0,Observed 2021,0,0,0
+19-3093,Historians,19,"Life, Physical, and Social Science",1.490678,1,63940.0,72130.0,11.065700422613832,4.9408,0.44,0,0,Observed 2021,0,0,0
+19-3094,Political Scientists,19,"Life, Physical, and Social Science",1.686549,1,122510.0,120430.0,11.715947938288217,10.165601,0.039,0,0,Observed 2021,0,0,0
+19-3099,"Social Scientists and Related Workers, All Other",19,"Life, Physical, and Social Science",1.084824,1,84430.0,90900.0,11.343678067663546,6.5,0.04,0,0,Observed 2021,0,0,0
+19-4011,Agricultural and Food Science Technicians,19,"Life, Physical, and Social Science",-0.0492323,0,42627.42490958788,87820.0,10.660253102342175,5.5438004,0.97,1,1,2016 BLS median x wage growth,1,0,0
+19-4021,Biological Technicians,19,"Life, Physical, and Social Science",0.1328288,1,48140.0,51770.0,10.781868711337063,6.8125997,0.3,0,0,Observed 2021,0,0,0
+19-4031,Chemical Technicians,19,"Life, Physical, and Social Science",-0.0940159,0,48990.0,55040.0,10.79937147463262,4.5735,0.57,1,0,Observed 2021,0,0,0
+19-4041,Geological and Petroleum Technicians,19,"Life, Physical, and Social Science",-0.0265366,0,64105.74393194215,87820.0,11.068289247816777,5.9484005,0.91,1,1,2016 BLS median x wage growth,1,0,0
+19-4051,Nuclear Technicians,19,"Life, Physical, and Social Science",-0.0905259,0,99340.0,95200.0,11.506303588661341,3.80305,0.85,1,0,Observed 2021,0,0,0
+19-4061,Social Science Research Assistants,19,"Life, Physical, and Social Science",1.125941,1,49720.0,56430.0,10.814162545624647,6.72255,0.65,1,0,Observed 2021,0,0,0
+19-4091,"Environmental Science and Protection Technicians, Including Health",19,"Life, Physical, and Social Science",-0.1429246,0,50165.2704861435,87820.0,10.82307824327468,6.274,0.77,1,1,2016 BLS median x wage growth,1,0,0
+19-4092,Forensic Science Technicians,19,"Life, Physical, and Social Science",0.0103722,1,61930.0,66850.0,11.033759993932106,4.7967,0.0095,0,0,Observed 2021,0,0,0
+19-4093,Forest and Conservation Technicians,19,"Life, Physical, and Social Science",-0.7611464,0,40368.341672035815,87820.0,10.605801134777735,3.9021,0.42,0,1,2016 BLS median x wage growth,1,0,0
+19-4099,"Life, Physical, and Social Science Technicians, All Other",19,"Life, Physical, and Social Science",0.176155,1,49030.0,55420.0,10.80018763464528,5.175667,0.61,1,0,Observed 2021,0,0,0
+21-1011,Substance Abuse and Behavioral Disorder Counselors,21,Community and Social Service,1.203909,1,46623.39123932821,57515.0,10.749857652100498,7.0763,0.033,0,1,2016 BLS median x wage growth,1,0,0
+21-1012,"Educational, Guidance, School, and Vocational Counselors",21,Community and Social Service,1.196385,1,60510.0,63090.0,11.010563919616366,7.6164002,0.0085,0,0,Observed 2021,0,0,0
+21-1013,Marriage and Family Therapists,21,Community and Social Service,1.47313,1,49880.0,59660.0,10.817375399793972,8.4232,0.014,0,0,Observed 2021,0,0,0
+21-1014,Mental Health Counselors,21,Community and Social Service,1.536944,1,48632.7265812715,57515.0,10.79205196971158,7.3034997,0.0048,0,1,2016 BLS median x wage growth,1,0,0
+21-1015,Rehabilitation Counselors,21,Community and Social Service,0.8346704,1,38560.0,44740.0,10.559970748724481,6.1754003,0.0094,0,0,Observed 2021,0,0,0
+21-1021,"Child, Family, and School Social Workers",21,Community and Social Service,0.9571291,1,49150.0,54880.0,10.802632125575313,6.4614997,0.028,0,0,Observed 2021,0,0,0
+21-1022,Healthcare Social Workers,21,Community and Social Service,1.093619,1,60840.0,62310.0,11.016002746373228,8.0,0.0035,0,0,Observed 2021,0,0,0
+21-1023,Mental Health and Substance Abuse Social Workers,21,Community and Social Service,1.253184,1,49130.0,57800.0,10.802225125162694,7.3674,0.0031,0,0,Observed 2021,0,0,0
+21-1091,Health Educators,21,Community and Social Service,0.9684216,1,60600.0,64930.00000000001,11.012050172057405,5.3861,0.045,0,0,Observed 2021,0,0,0
+21-1092,Probation Officers and Correctional Treatment Specialists,21,Community and Social Service,0.896767,1,60250.0,63290.0,11.0062578513529,5.981,0.25,0,0,Observed 2021,0,0,0
+21-1093,Social and Human Service Assistants,21,Community and Social Service,0.5573961,1,37610.0,40460.0,10.535025251464383,5.5743,0.13,0,0,Observed 2021,0,0,0
+21-1094,Community Health Workers,21,Community and Social Service,0.1347507,1,46590.0,47780.0,10.749141204810842,5.7272997,,,0,Observed 2021,0,0,0
+21-2011,Clergy,21,Community and Social Service,1.470103,1,49720.0,57230.0,10.814162545624647,7.3915997,0.0081,0,0,Observed 2021,0,0,0
+21-2021,"Directors, Religious Activities and Education",21,Community and Social Service,1.355036,1,46980.0,52880.0,10.757477258212903,6.0028996,0.025,0,0,Observed 2021,0,0,0
+23-1011,Lawyers,23,Legal,1.454044,1,127990.0,148030.0,11.759707414849837,10.3356,0.035,0,0,Observed 2021,0,0,0
+23-1012,Judicial Law Clerks,23,Legal,1.512581,1,50750.0,62730.0,10.834666896904034,9.549,0.41,0,0,Observed 2021,0,0,0
+23-1021,"Administrative Law Judges, Adjudicators, and Hearing Officers",23,Legal,1.547145,1,102550.0,104160.0,11.538105763500527,7.8467,0.64,1,0,Observed 2021,0,0,0
+23-1022,"Arbitrators, Mediators, and Conciliators",23,Legal,1.647241,1,49410.0,62350.0,10.807908111839795,6.88,0.06,0,0,Observed 2021,0,0,0
+23-1023,"Judges, Magistrate Judges, and Magistrates",23,Legal,1.646266,1,148030.0,142520.0,11.905170234907537,8.3648,0.4,0,0,Observed 2021,0,0,1
+23-2011,Paralegals and Legal Assistants,23,Legal,1.332659,1,56230.0,58330.0,10.937205701286247,5.1916,0.94,1,0,Observed 2021,0,0,0
+23-2091,Court Reporters,23,Legal,0.9032798,1,58259.37273928229,62730.0,10.972660263879467,4.0063,0.5,0,1,2016 BLS median x wage growth,1,0,0
+23-2093,"Title Examiners, Abstractors, and Searchers",23,Legal,1.384156,1,47310.0,52390.0,10.764476968625194,3.0504,0.99,1,0,Observed 2021,0,0,0
+25-1011,"Business Teachers, Postsecondary",25,Educational Instruction and Library,1.618228,1,94360.0,105720.0,11.45487253352161,10.0838995,,,0,Observed 2021,0,0,0
+25-1021,"Computer Science Teachers, Postsecondary",25,Educational Instruction and Library,1.390422,1,77910.0,89610.0,11.263309593324903,9.0295,,,0,Observed 2021,0,0,0
+25-1022,"Mathematical Science Teachers, Postsecondary",25,Educational Instruction and Library,1.406917,1,77580.0,87980.0,11.259064940993959,9.3253,,,0,Observed 2021,0,0,0
+25-1031,"Architecture Teachers, Postsecondary",25,Educational Instruction and Library,1.246342,1,95160.0,98600.0,11.463314964416893,9.165,,,0,Observed 2021,0,0,0
+25-1032,"Engineering Teachers, Postsecondary",25,Educational Instruction and Library,1.337249,1,104940.0,115590.0,11.561144037240703,10.602301,,,0,Observed 2021,0,0,0
+25-1041,"Agricultural Sciences Teachers, Postsecondary",25,Educational Instruction and Library,1.15419,1,95910.0,97520.0,11.471165530721997,10.6775,,,0,Observed 2021,0,0,0
+25-1042,"Biological Science Teachers, Postsecondary",25,Educational Instruction and Library,1.492517,1,81440.0,98710.0,11.307621831784349,10.9467,,,0,Observed 2021,0,0,0
+25-1043,"Forestry and Conservation Science Teachers, Postsecondary",25,Educational Instruction and Library,1.562946,1,82330.0,93510.0,11.31849084029247,11.291,,,0,Observed 2021,0,0,0
+25-1051,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",25,Educational Instruction and Library,1.521884,1,98070.0,102840.0,11.493436788386367,9.4993,,,0,Observed 2021,0,0,0
+25-1052,"Chemistry Teachers, Postsecondary",25,Educational Instruction and Library,1.449933,1,79410.0,94060.0,11.282379583889256,9.8988,,,0,Observed 2021,0,0,0
+25-1053,"Environmental Science Teachers, Postsecondary",25,Educational Instruction and Library,1.603297,1,81980.0,92210.0,11.314230594058328,10.7649,,,0,Observed 2021,0,0,0
+25-1054,"Physics Teachers, Postsecondary",25,Educational Instruction and Library,1.240154,1,93070.0,99480.0,11.441107177179756,10.448299,,,0,Observed 2021,0,0,0
+25-1061,"Anthropology and Archeology Teachers, Postsecondary",25,Educational Instruction and Library,1.534275,1,97340.0,102110.0,11.485965283387445,10.8725,,,0,Observed 2021,0,0,0
+25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",25,Educational Instruction and Library,1.66876,1,78910.0,91680.0,11.27606324151508,10.019,,,0,Observed 2021,0,0,0
+25-1063,"Economics Teachers, Postsecondary",25,Educational Instruction and Library,1.46189,1,104940.0,124090.0,11.561144037240703,10.477799,,,0,Observed 2021,0,0,0
+25-1064,"Geography Teachers, Postsecondary",25,Educational Instruction and Library,1.628536,1,81440.0,88150.0,11.307621831784349,10.5241995,,,0,Observed 2021,0,0,0
+25-1065,"Political Science Teachers, Postsecondary",25,Educational Instruction and Library,1.769565,1,81980.0,98980.0,11.314230594058328,10.8962,,,0,Observed 2021,0,0,0
+25-1066,"Psychology Teachers, Postsecondary",25,Educational Instruction and Library,1.716472,1,77860.0,88390.0,11.262667621164447,10.865,,,0,Observed 2021,0,0,0
+25-1067,"Sociology Teachers, Postsecondary",25,Educational Instruction and Library,1.770457,1,77980.0,87850.0,11.264207662536588,10.305201,,,0,Observed 2021,0,0,0
+25-1071,"Health Specialties Teachers, Postsecondary",25,Educational Instruction and Library,1.225631,1,102720.0,133310.0,11.539762118923788,8.98,,,0,Observed 2021,0,0,0
+25-1072,"Nursing Instructors and Teachers, Postsecondary",25,Educational Instruction and Library,0.74384,1,77440.0,82040.0,11.257258721950459,9.2718,,,0,Observed 2021,0,0,0
+25-1081,"Education Teachers, Postsecondary",25,Educational Instruction and Library,1.623696,1,63910.0,76990.0,11.065231122644327,10.6852,,,0,Observed 2021,0,0,0
+25-1082,"Library Science Teachers, Postsecondary",25,Educational Instruction and Library,1.626376,1,77100.0,80850.0,11.25285855955142,10.242701,,,0,Observed 2021,0,0,0
+25-1111,"Criminal Justice and Law Enforcement Teachers, Postsecondary",25,Educational Instruction and Library,1.754122,1,64599.99999999999,81730.0,11.075969689770693,7.9044,,,0,Observed 2021,0,0,0
+25-1112,"Law Teachers, Postsecondary",25,Educational Instruction and Library,1.801888,1,123470.0,130820.0,11.723753490561789,9.9707,,,0,Observed 2021,0,0,0
+25-1113,"Social Work Teachers, Postsecondary",25,Educational Instruction and Library,1.738791,1,71010.0,77650.0,11.17057599117614,10.4401,,,0,Observed 2021,0,0,0
+25-1121,"Art, Drama, and Music Teachers, Postsecondary",25,Educational Instruction and Library,1.007435,1,75940.0,86240.0,11.237698833785794,8.6374,,,0,Observed 2021,0,0,0
+25-1122,"Communications Teachers, Postsecondary",25,Educational Instruction and Library,1.70167,1,77560.0,84580.0,11.258807109356589,8.961901,,,0,Observed 2021,0,0,0
+25-1123,"English Language and Literature Teachers, Postsecondary",25,Educational Instruction and Library,1.85686,1,75930.0,82680.0,11.23756714220728,9.1033,,,0,Observed 2021,0,0,0
+25-1124,"Foreign Language and Literature Teachers, Postsecondary",25,Educational Instruction and Library,1.813892,1,77030.0,82990.0,11.251950235347012,10.0278,,,0,Observed 2021,0,0,0
+25-1125,"History Teachers, Postsecondary",25,Educational Instruction and Library,1.813362,1,78130.0,86460.0,11.26612938499079,10.0892,,,0,Observed 2021,0,0,0
+25-1126,"Philosophy and Religion Teachers, Postsecondary",25,Educational Instruction and Library,1.799875,1,77610.0,88260.0,11.259451563848184,10.7197,,,0,Observed 2021,0,0,0
+25-1191,Graduate Teaching Assistants,25,Educational Instruction and Library,1.376487,1,38869.854298383194,82835.00000000001,10.567974275405572,6.9075,,,1,2016 BLS median x wage growth,1,0,0
+25-1192,"Home Economics Teachers, Postsecondary",25,Educational Instruction and Library,1.467661,1,79630.0,93230.0,11.28514618525149,9.1935,,,0,Observed 2021,0,0,0
+25-1193,"Recreation and Fitness Studies Teachers, Postsecondary",25,Educational Instruction and Library,1.429312,1,72440.0,79080.0,11.19051391199735,10.124001,,,0,Observed 2021,0,0,0
+25-1194,"Vocational Education Teachers, Postsecondary",25,Educational Instruction and Library,0.3901885,1,59840.0,63130.0,10.99942961264836,5.252,,,0,Observed 2021,0,0,0
+25-2011,"Preschool Teachers, Except Special Education",25,Educational Instruction and Library,0.3222551,1,30210.0,36460.0,10.315928274380717,4.5002,0.0074,0,0,Observed 2021,0,0,0
+25-2012,"Kindergarten Teachers, Except Special Education",25,Educational Instruction and Library,0.6531022,1,60900.0,64489.99999999999,11.016988453697989,6.3814,0.15,0,0,Observed 2021,0,0,0
+25-2021,"Elementary School Teachers, Except Special Education",25,Educational Instruction and Library,1.016625,1,61400.0,67080.0,11.025165114135234,6.2788997,0.0044,0,0,Observed 2021,0,0,0
+25-2022,"Middle School Teachers, Except Special and Career/Technical Education",25,Educational Instruction and Library,1.284328,1,61320.0,66880.0,11.023861332985751,6.313,0.17,0,0,Observed 2021,0,0,0
+25-2023,"Career/Technical Education Teachers, Middle School",25,Educational Instruction and Library,0.6469598,1,61820.0,69410.0,11.031982215686106,6.5166,0.26,0,0,Observed 2021,0,0,0
+25-2031,"Secondary School Teachers, Except Special and Career/Technical Education",25,Educational Instruction and Library,1.248528,1,61820.0,69530.0,11.031982215686106,6.9694,0.0078,0,0,Observed 2021,0,0,0
+25-2032,"Career/Technical Education Teachers, Secondary School",25,Educational Instruction and Library,0.4222647,1,61820.0,68960.0,11.031982215686106,5.7581997,0.0088,0,0,Observed 2021,0,0,0
+25-2051,"Special Education Teachers, Preschool",25,Educational Instruction and Library,0.6546578,1,62420.0,71970.0,11.041641015824771,7.0575004,,,0,Observed 2021,0,0,0
+25-2052,"Special Education Teachers, Kindergarten and Elementary School",25,Educational Instruction and Library,0.9371846,1,61640.0,67090.0,11.029066289434052,6.8628,,,0,Observed 2021,0,0,0
+25-2053,"Special Education Teachers, Middle School",25,Educational Instruction and Library,1.334401,1,66478.34894022546,82835.00000000001,11.104631593785086,7.0601,0.016,0,1,2016 BLS median x wage growth,1,0,0
+25-2054,"Special Education Teachers, Secondary School",25,Educational Instruction and Library,0.9999323,1,67772.49712656182,82835.00000000001,11.123911744530588,6.502,0.0077,0,1,2016 BLS median x wage growth,1,0,0
+25-2059,"Special Education Teachers, All Other",25,Educational Instruction and Library,-0.2361226,0,61720.0,71330.0,11.030363306477097,6.9059997,,,0,Observed 2021,0,0,0
+25-3011,Adult Basic and Secondary Education and Literacy Teachers and Instructors,25,Educational Instruction and Library,1.440082,1,59720.0,60650.0,10.997422251653127,5.9347,0.19,0,0,Observed 2021,0,0,0
+25-3021,Self-Enrichment Education Teachers,25,Educational Instruction and Library,0.824783,1,43580.0,49230.0,10.68235360849861,5.5106,0.13,0,0,Observed 2021,0,0,0
+25-3099,"Teachers and Instructors, All Other",25,Educational Instruction and Library,1.486138,1,50540.0,62200.0,10.830520380942184,6.0393,,,0,Observed 2021,0,0,0
+25-4011,Archivists,25,Educational Instruction and Library,0.6928958,1,60050.0,61880.0,11.002932827508129,7.7428,0.76,1,0,Observed 2021,0,0,0
+25-4012,Curators,25,Educational Instruction and Library,0.6558576,1,60110.0,63880.0,11.003931496033207,8.7438,0.0068,0,0,Observed 2021,0,0,0
+25-4013,Museum Technicians and Conservators,25,Educational Instruction and Library,-0.1107287,0,47630.0,52030.0,10.771218093794905,6.2661,0.59,1,0,Observed 2021,0,0,0
+25-4021,Librarians,25,Educational Instruction and Library,0.9777895,1,65479.35735779037,82835.00000000001,11.089490217108724,7.4844,0.65,1,1,2016 BLS median x wage growth,1,0,0
+25-4031,Library Technicians,25,Educational Instruction and Library,0.1795232,1,36970.0,39070.0,10.517862051930678,4.4709,0.99,1,0,Observed 2021,0,0,0
+25-9011,Audio-Visual and Multimedia Collections Specialists,25,Educational Instruction and Library,0.272109,1,54308.81511783446,82835.00000000001,10.902441833774407,6.1510997,0.39,0,1,2016 BLS median x wage growth,1,0,0
+25-9021,Farm and Home Management Advisors,25,Educational Instruction and Library,0.7838627,1,49990.0,58040.0,10.819578264407616,7.7595,0.0075,0,0,Observed 2021,0,0,0
+25-9031,Instructional Coordinators,25,Educational Instruction and Library,1.32382,1,63740.0,70560.0,11.062567587971328,7.4371,0.0042,0,0,Observed 2021,0,0,0
+25-9041,Teacher Assistants,25,Educational Instruction and Library,0.7475703,1,28845.881942812997,82835.00000000001,10.269722521464104,3.6277,0.56,1,1,2016 BLS median x wage growth,1,0,0
+27-1011,Art Directors,27,"Arts, Design, Entertainment, Sports, and Media",0.727281,1,100890.0,115430.0,11.521786093402424,6.2477,0.023,0,0,Observed 2021,0,0,0
+27-1012,Craft Artists,27,"Arts, Design, Entertainment, Sports, and Media",-0.9173622,0,35930.0,40730.0,10.489327880107565,3.68,0.035,0,0,Observed 2021,0,0,0
+27-1013,"Fine Artists, Including Painters, Sculptors, and Illustrators",27,"Arts, Design, Entertainment, Sports, and Media",-0.6984655,0,60820.0,69010.0,11.015673961231355,4.1688,0.042,0,0,Observed 2021,0,0,0
+27-1014,Multimedia Artists and Animators,27,"Arts, Design, Entertainment, Sports, and Media",0.4317718,1,78790.0,86220.0,11.274541364239735,4.9737,0.015,0,0,Observed 2021,0,0,0
+27-1021,Commercial and Industrial Designers,27,"Arts, Design, Entertainment, Sports, and Media",0.5598583,1,77030.0,79680.0,11.251950235347012,5.3921,0.037,0,0,Observed 2021,0,0,0
+27-1022,Fashion Designers,27,"Arts, Design, Entertainment, Sports, and Media",0.5077618,1,77450.0,83650.0,11.257387845845015,5.264,0.021,0,0,Observed 2021,0,0,0
+27-1023,Floral Designers,27,"Arts, Design, Entertainment, Sports, and Media",-0.2188882,0,29880.0,32100.0,10.304944639246754,2.6399999,0.047,0,0,Observed 2021,0,0,0
+27-1024,Graphic Designers,27,"Arts, Design, Entertainment, Sports, and Media",0.5274013,1,50710.0,59970.0,10.833878408789065,5.3847,0.082,0,0,Observed 2021,0,0,0
+27-1025,Interior Designers,27,"Arts, Design, Entertainment, Sports, and Media",0.8219336,1,60340.0,62570.0,11.007750512713052,5.9518,0.022,0,0,Observed 2021,0,0,0
+27-1026,Merchandise Displayers and Window Trimmers,27,"Arts, Design, Entertainment, Sports, and Media",-0.7348464,0,32060.000000000004,35520.0,10.375364426163545,3.6234,0.48,0,0,Observed 2021,0,0,0
+27-1027,Set and Exhibit Designers,27,"Arts, Design, Entertainment, Sports, and Media",-0.1602642,0,54860.0,62960.0,10.912539764491594,7.218,0.0055,0,0,Observed 2021,0,0,0
+27-2011,Actors,27,"Arts, Design, Entertainment, Sports, and Media",0.5784018,1,52503.81896320744,62960.0,10.868641188090464,3.5201,0.37,0,1,Major-group median,1,0,0
+27-2012,Producers and Directors,27,"Arts, Design, Entertainment, Sports, and Media",0.8597838,1,79000.0,101950.0,11.27720313144916,5.4806,0.022,0,0,Observed 2021,0,0,0
+27-2021,Athletes and Sports Competitors,27,"Arts, Design, Entertainment, Sports, and Media",-1.290383,0,77300.0,116930.0,11.255449234575513,3.011,0.28,0,0,Observed 2021,0,0,0
+27-2022,Coaches and Scouts,27,"Arts, Design, Entertainment, Sports, and Media",0.3188508,1,38970.0,50550.0,10.570547398332755,5.7662997,0.013,0,0,Observed 2021,0,0,0
+27-2023,"Umpires, Referees, and Other Sports Officials",27,"Arts, Design, Entertainment, Sports, and Media",-0.1454976,0,35860.0,51710.0,10.487377747159124,2.5167,0.98,1,0,Observed 2021,0,0,0
+27-2031,Dancers,27,"Arts, Design, Entertainment, Sports, and Media",-1.79308,0,52503.81896320744,62960.0,10.868641188090464,1.9387,0.13,0,1,Major-group median,1,0,0
+27-2032,Choreographers,27,"Arts, Design, Entertainment, Sports, and Media",-0.8860701,0,42700.0,49630.0,10.661954199216716,5.0,0.004,0,0,Observed 2021,0,0,0
+27-2041,Music Directors and Composers,27,"Arts, Design, Entertainment, Sports, and Media",1.03168,1,49130.0,65080.0,10.802225125162694,6.4357,0.015,0,0,Observed 2021,0,0,0
+27-2042,Musicians and Singers,27,"Arts, Design, Entertainment, Sports, and Media",0.2904993,1,52503.81896320744,62960.0,10.868641188090464,5.4405,0.074,0,1,Major-group median,1,0,0
+27-3011,Radio and Television Announcers,27,"Arts, Design, Entertainment, Sports, and Media",1.123739,1,37630.0,56110.0,10.535556883587484,5.0889,0.1,0,0,Observed 2021,0,0,0
+27-3012,Public Address System and Other Announcers,27,"Arts, Design, Entertainment, Sports, and Media",0.7731112,1,32853.20044962645,62960.0,10.399804445335368,2.3635,0.72,1,1,2016 BLS median x wage growth,1,0,0
+27-3021,Broadcast News Analysts,27,"Arts, Design, Entertainment, Sports, and Media",1.229622,1,64344.13965047779,62960.0,11.07200113895451,5.0206,0.067,0,1,2016 BLS median x wage growth,1,0,0
+27-3022,Reporters and Correspondents,27,"Arts, Design, Entertainment, Sports, and Media",1.47074,1,42933.93369056228,62960.0,10.667417787362343,6.1377,0.11,0,1,2016 BLS median x wage growth,1,0,0
+27-3031,Public Relations Specialists,27,"Arts, Design, Entertainment, Sports, and Media",1.517637,1,62800.0,73250.0,11.04771035245629,6.1665998,0.18,0,0,Observed 2021,0,0,0
+27-3041,Editors,27,"Arts, Design, Entertainment, Sports, and Media",1.190631,1,63350.0,76400.0,11.056430185749285,6.3914,0.055,0,0,Observed 2021,0,0,0
+27-3042,Technical Writers,27,"Arts, Design, Entertainment, Sports, and Media",1.316551,1,78060.0,81470.0,11.265233040734605,5.307,0.89,1,0,Observed 2021,0,0,0
+27-3043,Writers and Authors,27,"Arts, Design, Entertainment, Sports, and Media",1.170131,1,69510.0,81120.0,11.149225906094532,5.0934496,0.038,0,0,Observed 2021,0,0,0
+27-3091,Interpreters and Translators,27,"Arts, Design, Entertainment, Sports, and Media",1.351959,1,49110.0,58400.0,10.80181795903329,6.5854,0.38,0,0,Observed 2021,0,0,0
+27-4011,Audio and Video Equipment Technicians,27,"Arts, Design, Entertainment, Sports, and Media",-0.120451,0,48820.0,55310.0,10.79589534394695,4.2648,0.55,1,0,Observed 2021,0,0,0
+27-4012,Broadcast Technicians,27,"Arts, Design, Entertainment, Sports, and Media",-0.1105672,0,44740.0,51280.0,10.70862323504412,4.0311,0.74,1,0,Observed 2021,0,0,0
+27-4013,Radio Operators,27,"Arts, Design, Entertainment, Sports, and Media",0.9408438,1,52503.81896320744,62960.0,10.868641188090464,2.8539999,0.98,1,1,2016 BLS median x wage growth,1,0,0
+27-4014,Sound Engineering Technicians,27,"Arts, Design, Entertainment, Sports, and Media",0.3384944,1,60500.0,67360.0,11.010398644018933,3.312,0.13,0,0,Observed 2021,0,0,0
+27-4021,Photographers,27,"Arts, Design, Entertainment, Sports, and Media",-0.3821391,0,38950.0,48210.0,10.570034051298894,3.44,0.021,0,0,Observed 2021,0,0,0
+27-4031,"Camera Operators, Television, Video, and Motion Picture",27,"Arts, Design, Entertainment, Sports, and Media",-0.6289793,0,49230.0,61740.0,10.804258472752247,4.3886,0.6,1,0,Observed 2021,0,0,0
+27-4032,Film and Video Editors,27,"Arts, Design, Entertainment, Sports, and Media",0.6566918,1,62680.0,76000.0,11.045797696469958,4.6811,0.31,0,0,Observed 2021,0,0,0
+29-1011,Chiropractors,29,Healthcare Practitioners and Technical,0.0516267,1,75000.0,81240.0,11.225243392518447,10.0625,0.027,0,0,Observed 2021,0,0,0
+29-1021,"Dentists, General",29,Healthcare Practitioners and Technical,-0.3476516,0,160370.0,167160.0,11.985238924502854,9.9878,0.0044,0,0,Observed 2021,0,0,1
+29-1022,Oral and Maxillofacial Surgeons,29,Healthcare Practitioners and Technical,-0.3302738,0,208000.0,311460.0,12.245293358683455,11.6424,0.0036,0,1,"Above BLS cap (set to $208,000)",0,0,1
+29-1023,Orthodontists,29,Healthcare Practitioners and Technical,0.0205331,1,208000.0,267280.0,12.245293358683455,11.9182005,0.023,0,1,"Above BLS cap (set to $208,000)",0,0,1
+29-1024,Prosthodontists,29,Healthcare Practitioners and Technical,-0.2144845,0,100950.0,143730.0,11.522380623740984,11.4148,0.055,0,0,Observed 2021,0,0,0
+29-1031,Dietitians and Nutritionists,29,Healthcare Practitioners and Technical,1.363892,1,61650.0,65620.0,11.02922850859249,7.4277,0.0039,0,0,Observed 2021,0,0,0
+29-1041,Optometrists,29,Healthcare Practitioners and Technical,0.2003319,1,124300.0,125440.0,11.730453277498803,10.913,0.14,0,0,Observed 2021,0,0,0
+29-1051,Pharmacists,29,Healthcare Practitioners and Technical,0.5705959,1,128570.0,125690.0,11.764228782078295,9.5723,0.012,0,0,Observed 2021,0,0,0
+29-1061,Anesthesiologists,29,Healthcare Practitioners and Technical,0.211804,1,208000.0,80960.00000000001,12.245293358683455,11.6055,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1062,Family and General Practitioners,29,Healthcare Practitioners and Technical,1.115116,1,208000.0,80960.00000000001,12.245293358683455,11.2411995,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1063,"Internists, General",29,Healthcare Practitioners and Technical,1.001316,1,208000.0,80960.00000000001,12.245293358683455,11.612499,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1064,Obstetricians and Gynecologists,29,Healthcare Practitioners and Technical,0.3644282,1,208000.0,80960.00000000001,12.245293358683455,11.3625,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1065,"Pediatricians, General",29,Healthcare Practitioners and Technical,1.146142,1,191840.44035875515,80960.00000000001,12.164419265706764,10.404,,,1,2016 BLS median x wage growth,1,0,1
+29-1066,Psychiatrists,29,Healthcare Practitioners and Technical,1.365892,1,208000.0,80960.00000000001,12.245293358683455,11.3752,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1067,Surgeons,29,Healthcare Practitioners and Technical,-0.145476,0,208000.0,80960.00000000001,12.245293358683455,11.2932005,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1069,"Physicians and Surgeons, All Other",29,Healthcare Practitioners and Technical,0.6186871,1,208000.0,80960.00000000001,12.245293358683455,11.329833,,,1,"Above BLS cap (set to $208,000)",1,0,1
+29-1071,Physician Assistants,29,Healthcare Practitioners and Technical,0.0402409,1,121530.0,119460.0,11.707916424864846,6.8398,0.14,0,0,Observed 2021,0,0,0
+29-1081,Podiatrists,29,Healthcare Practitioners and Technical,0.5537257,1,145840.0,158380.0,11.890265409352544,10.0559,0.0046,0,0,Observed 2021,0,0,1
+29-1122,Occupational Therapists,29,Healthcare Practitioners and Technical,0.2657048,1,85570.0,89470.0,11.357090033412101,7.4884996,0.0035,0,0,Observed 2021,0,0,0
+29-1123,Physical Therapists,29,Healthcare Practitioners and Technical,-0.0588146,0,95620.0,92920.0,11.468137282180095,9.0778,0.021,0,0,Observed 2021,0,0,0
+29-1124,Radiation Therapists,29,Healthcare Practitioners and Technical,-0.3161771,0,82790.0,94000.0,11.324062560132852,5.1635,0.34,0,0,Observed 2021,0,0,0
+29-1125,Recreational Therapists,29,Healthcare Practitioners and Technical,0.4009678,1,47940.0,53900.0,10.777705507988376,6.9096336,0.0028,0,0,Observed 2021,0,0,0
+29-1126,Respiratory Therapists,29,Healthcare Practitioners and Technical,-0.1994213,0,61830.0,68190.0,11.032143962552615,5.0221,0.066,0,0,Observed 2021,0,0,0
+29-1127,Speech-Language Pathologists,29,Healthcare Practitioners and Technical,1.343344,1,79060.0,85820.0,11.277962336850676,8.191,0.0064,0,0,Observed 2021,0,0,0
+29-1128,Exercise Physiologists,29,Healthcare Practitioners and Technical,0.3066196,1,47940.0,54030.0,10.777705507988376,7.2493,,,0,Observed 2021,0,0,0
+29-1131,Veterinarians,29,Healthcare Practitioners and Technical,-0.0842553,0,100370.0,109920.0,11.516618636807847,10.7794,0.038,0,0,Observed 2021,0,0,0
+29-1141,Registered Nurses,29,Healthcare Practitioners and Technical,0.2723904,1,77600.0,82750.0,11.25932270617131,6.57756,,,0,Observed 2021,0,0,0
+29-1151,Nurse Anesthetists,29,Healthcare Practitioners and Technical,0.1344116,1,195610.0,202470.0,12.183878160020406,8.2587,,,0,Observed 2021,0,0,1
+29-1161,Nurse Midwives,29,Healthcare Practitioners and Technical,0.3052241,1,112830.0,114210.0,11.633637540132492,7.973,,,0,Observed 2021,0,0,0
+29-1171,Nurse Practitioners,29,Healthcare Practitioners and Technical,0.3016596,1,120680.0,118040.0,11.700897693272998,8.2659,,,0,Observed 2021,0,0,0
+29-1181,Audiologists,29,Healthcare Practitioners and Technical,0.6955392,1,78950.0,86050.0,11.276570019683788,10.4999,0.0033,0,0,Observed 2021,0,0,0
+29-1199,"Health Diagnosing and Treating Practitioners, All Other",29,Healthcare Practitioners and Technical,0.6788277,1,84607.77572600757,80960.00000000001,11.345781453025634,8.688933,0.02,0,1,2016 BLS median x wage growth,1,0,0
+29-2011,Medical and Clinical Laboratory Technologists,29,Healthcare Practitioners and Technical,-0.042349,0,69327.74538558007,80960.00000000001,11.146600471367075,5.9999747,0.9,1,1,2016 BLS median x wage growth,1,0,0
+29-2012,Medical and Clinical Laboratory Technicians,29,Healthcare Practitioners and Technical,-0.2827884,0,44216.72969982551,80960.00000000001,10.696858496448789,5.7431,0.47,0,1,2016 BLS median x wage growth,1,0,0
+29-2021,Dental Hygienists,29,Healthcare Practitioners and Technical,-0.3524675,0,82768.72304016117,80960.00000000001,11.32380552795037,5.2217,0.68,1,1,2016 BLS median x wage growth,1,0,0
+29-2031,Cardiovascular Technologists and Technicians,29,Healthcare Practitioners and Technical,-0.131293,0,60570.0,62020.0,11.011554999974992,4.5875,0.23,0,0,Observed 2021,0,0,0
+29-2032,Diagnostic Medical Sonographers,29,Healthcare Practitioners and Technical,-0.2743202,0,77740.0,80680.0,11.261125204406214,5.6165,0.35,0,0,Observed 2021,0,0,0
+29-2033,Nuclear Medicine Technologists,29,Healthcare Practitioners and Technical,-0.0226015,0,78760.0,84850.0,11.274160532753061,5.4313,0.13,0,0,Observed 2021,0,0,0
+29-2034,Radiologic Technologists,29,Healthcare Practitioners and Technical,-0.4048342,0,61370.0,66490.0,11.024676395383143,4.8313003,,,0,Observed 2021,0,0,0
+29-2035,Magnetic Resonance Imaging Technologists,29,Healthcare Practitioners and Technical,-0.1366283,0,77360.0,77820.0,11.256225130127175,4.2588,,,0,Observed 2021,0,0,0
+29-2041,Emergency Medical Technicians and Paramedics,29,Healthcare Practitioners and Technical,-0.6994473,0,37087.56249790242,80960.00000000001,10.52103694974501,3.5707998,0.049,0,1,2016 BLS median x wage growth,1,0,0
+29-2051,Dietetic Technicians,29,Healthcare Practitioners and Technical,-0.1277389,0,29520.0,34160.0,10.292823278714408,2.2319,0.13,0,0,Observed 2021,0,0,0
+29-2052,Pharmacy Technicians,29,Healthcare Practitioners and Technical,-0.0233856,0,36740.0,37970.0,10.511621358769117,2.7084,0.92,1,0,Observed 2021,0,0,0
+29-2053,Psychiatric Technicians,29,Healthcare Practitioners and Technical,-0.0011,0,36570.0,38000.0,10.506983511143426,4.9611,0.043,0,0,Observed 2021,0,0,0
+29-2054,Respiratory Therapy Technicians,29,Healthcare Practitioners and Technical,-0.0883059,0,56511.1374700209,80960.00000000001,10.942193021071477,5.4198,0.1,0,1,2016 BLS median x wage growth,1,0,0
+29-2055,Surgical Technologists,29,Healthcare Practitioners and Technical,-0.5417635,0,48530.0,53590.0,10.789937442399262,3.9938002,0.34,0,0,Observed 2021,0,0,0
+29-2056,Veterinary Technologists and Technicians,29,Healthcare Practitioners and Technical,-0.2819632,0,36850.0,38250.0,10.514610897617482,4.517,0.029,0,0,Observed 2021,0,0,0
+29-2057,Ophthalmic Medical Technicians,29,Healthcare Practitioners and Technical,0.0829021,1,37180.0,41120.0,10.523526261275435,3.087,,,0,Observed 2021,0,0,0
+29-2061,Licensed Practical and Licensed Vocational Nurses,29,Healthcare Practitioners and Technical,-0.2979922,0,48070.0,51850.0,10.780413560888006,3.7942,0.058,0,0,Observed 2021,0,0,0
+29-2071,Medical Records and Health Information Technicians,29,Healthcare Practitioners and Technical,0.5524089,1,43183.68158617105,80960.00000000001,10.67321796180922,3.1387,0.91,1,1,2016 BLS median x wage growth,1,0,0
+29-2081,"Opticians, Dispensing",29,Healthcare Practitioners and Technical,0.0285751,1,37570.0,43060.0,10.533961138568015,3.5772,0.71,1,0,Observed 2021,0,0,0
+29-2091,Orthotists and Prosthetists,29,Healthcare Practitioners and Technical,0.1256412,1,75440.0,79820.0,11.23109291730734,7.0599,0.0035,0,0,Observed 2021,0,0,0
+29-2092,Hearing Aid Specialists,29,Healthcare Practitioners and Technical,0.4584805,1,59500.0,59960.0,10.993731591533722,5.1085,,,0,Observed 2021,0,0,0
+29-2099,"Health Technologists and Technicians, All Other",29,Healthcare Practitioners and Technical,-0.2805267,0,45720.0,49230.0,10.730291117908747,4.66325,,,0,Observed 2021,0,0,0
+29-9011,Occupational Health and Safety Specialists,29,Healthcare Practitioners and Technical,0.5978742,1,80509.63980260912,80960.00000000001,11.296132205338038,6.2732,0.17,0,1,2016 BLS median x wage growth,1,0,0
+29-9012,Occupational Health and Safety Technicians,29,Healthcare Practitioners and Technical,0.3289637,1,55421.32847100081,80960.00000000001,10.922719789096845,6.25,0.25,0,1,2016 BLS median x wage growth,1,0,0
+29-9091,Athletic Trainers,29,Healthcare Practitioners and Technical,-0.0953968,0,48420.0,54650.0,10.78766823049205,7.5848002,0.0071,0,0,Observed 2021,0,0,0
+29-9092,Genetic Counselors,29,Healthcare Practitioners and Technical,1.477603,1,80150.0,86640.0,11.291655158037699,8.0,,,0,Observed 2021,0,0,0
+29-9099,"Healthcare Practitioners and Technical Workers, All Other",29,Healthcare Practitioners and Technical,0.2785947,1,58750.0,64879.99999999999,10.981046432006405,6.0995,,,0,Observed 2021,0,0,0
+31-1011,Home Health Aides,31,Healthcare Support,-0.404814,0,25655.920185264607,39230.0,10.152529630410271,2.6082,0.39,0,1,2016 BLS median x wage growth,1,0,0
+31-1013,Psychiatric Aides,31,Healthcare Support,-0.2746419,0,30333.017139392494,39230.0,10.319992072800476,3.0638,0.47,0,1,2016 BLS median x wage growth,1,0,0
+31-1014,Nursing Assistants,31,Healthcare Support,-0.5148466,0,30185.438837441856,39230.0,10.31511492938696,2.3464,,,1,2016 BLS median x wage growth,1,0,0
+31-1015,Orderlies,31,Healthcare Support,-1.08762,0,30298.960608173114,39230.0,10.318868687548463,1.9757999,,,1,2016 BLS median x wage growth,1,0,0
+31-2011,Occupational Therapy Assistants,31,Healthcare Support,-0.0745205,0,61730.0,63560.0,11.030525315387942,5.3855,0.028,0,0,Observed 2021,0,0,0
+31-2012,Occupational Therapy Aides,31,Healthcare Support,-0.3573223,0,33560.0,39230.0,10.421090160581143,3.5769,0.27,0,0,Observed 2021,0,0,0
+31-2021,Physical Therapist Assistants,31,Healthcare Support,-0.2472779,0,61180.0,60740.0,11.021575617704894,5.0017,0.018,0,0,Observed 2021,0,0,0
+31-2022,Physical Therapist Aides,31,Healthcare Support,-0.6148192,0,29200.0,30370.0,10.281923988256374,3.2544,0.61,1,0,Observed 2021,0,0,0
+31-9011,Massage Therapists,31,Healthcare Support,-0.6818891,0,46910.0,49260.0,10.755986151322503,3.0667,0.54,1,0,Observed 2021,0,0,0
+31-9091,Dental Assistants,31,Healthcare Support,-0.3458537,0,38660.0,42510.0,10.562560752762321,3.6859,0.51,1,0,Observed 2021,0,0,0
+31-9092,Medical Assistants,31,Healthcare Support,0.2356488,1,37190.0,38190.0,10.523795186919116,3.3224,0.3,0,0,Observed 2021,0,0,0
+31-9093,Medical Equipment Preparers,31,Healthcare Support,-0.7762876,0,38220.0,42420.0,10.551114217794265,3.225,0.78,1,0,Observed 2021,0,0,0
+31-9094,Medical Transcriptionists,31,Healthcare Support,1.196181,1,30100.0,34220.0,10.312280450736967,3.2989001,0.89,1,0,Observed 2021,0,0,0
+31-9095,Pharmacy Aides,31,Healthcare Support,-0.0284926,0,29930.0,34560.0,10.306616600846745,2.1429,0.72,1,0,Observed 2021,0,0,0
+31-9096,Veterinary Assistants and Laboratory Animal Caretakers,31,Healthcare Support,-0.5899488,0,29780.0,31780.0,10.301592306238,3.281,0.86,1,0,Observed 2021,0,0,0
+31-9097,Phlebotomists,31,Healthcare Support,-0.2526035,0,37380.0,38450.0,10.528891081009554,3.0915,,,0,Observed 2021,0,0,0
+31-9099,"Healthcare Support Workers, All Other",31,Healthcare Support,0.2520649,1,37740.0,40690.0,10.53847581892254,3.93335,,,0,Observed 2021,0,0,0
+33-1011,First-Line Supervisors of Correctional Officers,33,Protective Service,-0.3614321,0,62220.0,69750.0,11.038431770451629,2.6048,0.025,0,0,Observed 2021,0,0,0
+33-1012,First-Line Supervisors of Police and Detectives,33,Protective Service,-0.1961966,0,99330.0,98760.0,11.506202919209402,3.8318,0.0044,0,0,Observed 2021,0,0,0
+33-1021,First-Line Supervisors of Fire Fighting and Prevention Workers,33,Protective Service,-0.636405,0,78230.0,83270.0,11.267408484679127,3.9552002,0.0036,0,0,Observed 2021,0,0,0
+33-2011,Firefighters,33,Protective Service,-1.287125,0,50700.0,55290.0,10.833681189579275,3.3364,0.17,0,0,Observed 2021,0,0,0
+33-2021,Fire Inspectors and Investigators,33,Protective Service,-0.1516908,0,64599.99999999999,69680.0,11.075969689770693,3.57315,0.48,0,0,Observed 2021,0,0,0
+33-2022,Forest Fire Inspectors and Prevention Specialists,33,Protective Service,-0.3418539,0,42600.0,54340.0,10.659609532257463,3.9378,0.048,0,0,Observed 2021,0,0,0
+33-3011,Bailiffs,33,Protective Service,-0.1705261,0,48320.0,52340.0,10.785600832608697,2.8364,0.36,0,0,Observed 2021,0,0,0
+33-3012,Correctional Officers and Jailers,33,Protective Service,-0.6690897,0,47920.0,53420.0,10.777288232789331,2.1484,0.6,1,0,Observed 2021,0,0,0
+33-3021,Detectives and Criminal Investigators,33,Protective Service,0.1511265,1,83640.0,90370.0,11.334277153542569,4.35104,0.34,0,0,Observed 2021,0,0,0
+33-3031,Fish and Game Wardens,33,Protective Service,-0.5055484,0,60730.0,58190.0,11.014193088891622,5.3504,0.08,0,0,Observed 2021,0,0,0
+33-3041,Parking Enforcement Workers,33,Protective Service,-0.6273561,0,46590.0,46050.0,10.749141204810842,2.0730999,0.84,1,0,Observed 2021,0,0,0
+33-3051,Police and Sheriff's Patrol Officers,33,Protective Service,-0.6402014,0,64610.0,70750.0,11.076124476552211,3.1753001,0.098,0,0,Observed 2021,0,0,0
+33-3052,Transit and Railroad Police,33,Protective Service,-0.7447406,0,64930.00000000001,69570.0,11.081065045502532,4.3381,0.57,1,0,Observed 2021,0,0,0
+33-9011,Animal Control Workers,33,Protective Service,-0.3902585,0,39160.0,42620.0,10.575411096644446,2.5951,0.21,0,0,Observed 2021,0,0,0
+33-9021,Private Detectives and Investigators,33,Protective Service,0.6147625,1,59380.0,60970.0,10.99171274831775,4.5066,0.31,0,0,Observed 2021,0,0,0
+33-9031,Gaming Surveillance Officers and Gaming Investigators,33,Protective Service,0.4327424,1,35450.0,38080.0,10.475878531960273,2.2437,0.95,1,0,Observed 2021,0,0,0
+33-9032,Security Guards,33,Protective Service,-0.4228095,0,31470.0,35830.0,10.356789990058452,2.2215002,0.84,1,0,Observed 2021,0,0,0
+33-9091,Crossing Guards,33,Protective Service,-0.3971661,0,31450.0,35670.0,10.356154262128587,1.9734,0.49,0,0,Observed 2021,0,0,0
+33-9092,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",33,Protective Service,-0.3161409,0,25630.0,27320.0,10.151518819358117,2.6861,0.67,1,0,Observed 2021,0,0,0
+33-9093,Transportation Security Screeners,33,Protective Service,-0.5229555,0,45470.0,46380.0,10.724808046819057,2.1852,,,0,Observed 2021,0,0,0
+33-9099,"Protective Service Workers, All Other",33,Protective Service,-0.017191,0,38210.0,42160.0,10.550852540440946,2.7542999,,,0,Observed 2021,0,0,0
+35-1011,Chefs and Head Cooks,35,Food Preparation and Serving,-0.1720309,0,50160.0,56920.0,10.822973175306803,4.4438,0.1,0,0,Observed 2021,0,0,0
+35-1012,First-Line Supervisors of Food Preparation and Serving Workers,35,Food Preparation and Serving,-0.1501443,0,36570.0,39150.0,10.506983511143426,1.9835,0.63,1,0,Observed 2021,0,0,0
+35-2011,"Cooks, Fast Food",35,Food Preparation and Serving,-0.3906226,0,24180.0,25490.0,10.093281124168783,1.5798,0.81,1,0,Observed 2021,0,0,0
+35-2012,"Cooks, Institution and Cafeteria",35,Food Preparation and Serving,-0.5586923,0,29910.0,31520.0,10.305948151623994,2.5133,0.83,1,0,Observed 2021,0,0,0
+35-2013,"Cooks, Private Household",35,Food Preparation and Serving,-0.6394508,0,42920.0,43260.0,10.667093196744634,3.1253,0.3,0,0,Observed 2021,0,0,0
+35-2014,"Cooks, Restaurant",35,Food Preparation and Serving,-0.7585588,0,30010.0,31630.0,10.309285938434412,2.6534998,0.96,1,0,Observed 2021,0,0,0
+35-2015,"Cooks, Short Order",35,Food Preparation and Serving,-0.5674362,0,28560.0,28110.0,10.25976241645352,1.9046,0.94,1,0,Observed 2021,0,0,0
+35-2021,Food Preparation Workers,35,Food Preparation and Serving,-0.9339887,0,28780.0,28810.0,10.267435980441359,2.7068,0.87,1,0,Observed 2021,0,0,0
+35-3011,Bartenders,35,Food Preparation and Serving,-0.4109996,0,26350.0,30340.0,10.179223553969509,2.0281,0.77,1,0,Observed 2021,0,0,0
+35-3021,"Combined Food Preparation and Serving Workers, Including Fast Food",35,Food Preparation and Serving,-0.3083948,0,22068.632230156814,29255.000000000004,10.001912523164323,1.7064,0.92,1,1,2016 BLS median x wage growth,1,0,0
+35-3022,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop",35,Food Preparation and Serving,-0.3211086,0,22670.297615032487,29255.000000000004,10.028810871559754,2.0791001,0.96,1,1,2016 BLS median x wage growth,1,0,0
+35-3031,Waiters and Waitresses,35,Food Preparation and Serving,-0.4693402,0,26000.0,29010.0,10.165851817003619,2.1738,0.94,1,0,Observed 2021,0,0,0
+35-3041,"Food Servers, Nonrestaurant",35,Food Preparation and Serving,-0.4450331,0,28730.0,29500.0,10.265697151973335,1.8714,0.86,1,0,Observed 2021,0,0,0
+35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,35,Food Preparation and Serving,-1.432733,0,27170.0,27690.0,10.209868702420394,1.6844,0.91,1,0,Observed 2021,0,0,0
+35-9021,Dishwashers,35,Food Preparation and Serving,-1.561163,0,28130.0,27350.0,10.244591901483902,1.5155001,0.77,1,0,Observed 2021,0,0,0
+35-9031,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",35,Food Preparation and Serving,0.1821651,1,24600.0,26000.0,10.110501721920453,1.9154,0.97,1,0,Observed 2021,0,0,0
+37-1011,First-Line Supervisors of Housekeeping and Janitorial Workers,37,Building and Grounds Cleaning and Maintenance,-0.3668852,0,39630.0,45100.0,10.58734168618448,2.9491,0.94,1,0,Observed 2021,0,0,0
+37-1012,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",37,Building and Grounds Cleaning and Maintenance,-0.4855586,0,48800.0,53270.0,10.795485591841238,4.8333,0.57,1,0,Observed 2021,0,0,0
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",37,Building and Grounds Cleaning and Maintenance,-1.093042,0,29760.0,31860.0,10.300920488947028,2.2117,0.66,1,0,Observed 2021,0,0,0
+37-2012,Maids and Housekeeping Cleaners,37,Building and Grounds Cleaning and Maintenance,-1.030813,0,28780.0,29580.0,10.267435980441359,1.6901001,0.69,1,0,Observed 2021,0,0,0
+37-2021,Pest Control Workers,37,Building and Grounds Cleaning and Maintenance,-0.7243282,0,37540.0,40640.0,10.533162310140499,2.1111,0.66,1,0,Observed 2021,0,0,0
+37-3011,Landscaping and Groundskeeping Workers,37,Building and Grounds Cleaning and Maintenance,-1.656454,0,34430.0,35240.0,10.44668355633257,2.7467,0.95,1,0,Observed 2021,0,0,0
+37-3012,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",37,Building and Grounds Cleaning and Maintenance,-0.9335945,0,38270.0,40500.0,10.552421578419748,2.5275002,0.97,1,0,Observed 2021,0,0,0
+37-3013,Tree Trimmers and Pruners,37,Building and Grounds Cleaning and Maintenance,-1.580793,0,46970.0,47450.0,10.757264379021041,1.5308,0.77,1,0,Observed 2021,0,0,0
+39-1011,Gaming Supervisors,39,Personal Care and Service,1.015314,1,57351.198573432215,32495.000000000004,10.95694902161432,2.5806,0.28,0,1,2016 BLS median x wage growth,1,0,0
+39-1012,Slot Supervisors,39,Personal Care and Service,0.0270202,1,40958.65487983837,32495.000000000004,10.620318419326454,2.4332,0.54,1,1,2016 BLS median x wage growth,1,0,0
+39-1021,First-Line Supervisors of Personal Service Workers,39,Personal Care and Service,0.6279178,1,41662.48985837217,32495.000000000004,10.637356479192555,4.0729504,0.076,0,1,2016 BLS median x wage growth,1,0,0
+39-2011,Animal Trainers,39,Personal Care and Service,-0.7293655,0,31280.0,38230.0,10.350734194659248,2.4579,0.1,0,0,Observed 2021,0,0,0
+39-2021,Nonfarm Animal Caretakers,39,Personal Care and Service,-0.5279816,0,28600.0,29520.0,10.261161996807944,2.8472002,0.82,1,0,Observed 2021,0,0,0
+39-3011,Gaming Dealers,39,Personal Care and Service,0.0302909,1,24960.0,28960.0,10.125029822483365,2.1612,0.96,1,0,Observed 2021,0,0,0
+39-3012,Gaming and Sports Book Writers and Runners,39,Personal Care and Service,0.365378,1,27530.0,29110.0,10.223031598136654,2.2178001,0.91,1,0,Observed 2021,0,0,0
+39-3021,Motion Picture Projectionists,39,Personal Care and Service,-0.6494384,0,29350.0,32970.0,10.287047825256243,1.6361,0.97,1,0,Observed 2021,0,0,0
+39-3031,"Ushers, Lobby Attendants, and Ticket Takers",39,Personal Care and Service,-0.1112865,0,24440.0,26390.0,10.103976413285531,1.8408,0.96,1,0,Observed 2021,0,0,0
+39-3091,Amusement and Recreation Attendants,39,Personal Care and Service,-0.2293367,0,24500.0,26110.0,10.106428396532818,1.401,0.72,1,0,Observed 2021,0,0,0
+39-3092,Costume Attendants,39,Personal Care and Service,-0.2958649,0,47850.0,54590.0,10.7758263968811,3.6605,0.61,1,0,Observed 2021,0,0,0
+39-3093,"Locker Room, Coatroom, and Dressing Room Attendants",39,Personal Care and Service,0.2794888,1,28570.0,30220.0,10.260112495224819,1.9883001,0.43,0,0,Observed 2021,0,0,0
+39-4011,Embalmers,39,Personal Care and Service,-0.6571462,0,47780.0,51210.0,10.7743624208798,5.1069,0.54,1,0,Observed 2021,0,0,0
+39-4021,Funeral Attendants,39,Personal Care and Service,-0.1577413,0,29230.0,31630.0,10.282950858105291,2.8673,0.37,0,0,Observed 2021,0,0,0
+39-4031,"Morticians, Undertakers, and Funeral Directors",39,Personal Care and Service,-0.1143887,0,48950.0,56360.0,10.798554647958657,4.8107,,,0,Observed 2021,0,0,0
+39-5011,Barbers,39,Personal Care and Service,-0.5433185,0,29970.0,35700.0,10.307952160310709,2.7883,0.8,1,0,Observed 2021,0,0,0
+39-5012,"Hairdressers, Hairstylists, and Cosmetologists",39,Personal Care and Service,-0.6155546,0,29670.0,35990.0,10.297891713284868,2.7917001,0.11,0,0,Observed 2021,0,0,0
+39-5091,"Makeup Artists, Theatrical and Performance",39,Personal Care and Service,-0.4973671,0,134750.0,124380.0,11.811176488771244,3.1738,0.01,0,0,Observed 2021,0,0,1
+39-5092,Manicurists and Pedicurists,39,Personal Care and Service,-0.0792243,0,29210.0,30480.0,10.282266395381786,1.7951,0.95,1,0,Observed 2021,0,0,0
+39-5093,Shampooers,39,Personal Care and Service,-0.5005988,0,24440.0,25160.0,10.103976413285531,2.566,0.79,1,0,Observed 2021,0,0,0
+39-5094,Skincare Specialists,39,Personal Care and Service,-0.0372525,0,37300.0,41700.0,10.526748605631907,3.132,0.29,0,0,Observed 2021,0,0,0
+39-6011,Baggage Porters and Bellhops,39,Personal Care and Service,-0.9139996,0,29120.0,30040.0,10.279180502310622,1.8472,0.83,1,0,Observed 2021,0,0,0
+39-6012,Concierges,39,Personal Care and Service,1.070776,1,35210.0,37520.0,10.469085412149099,3.6671,0.21,0,0,Observed 2021,0,0,0
+39-7011,Tour Guides and Escorts,39,Personal Care and Service,0.7355828,1,28289.625266229825,32495.000000000004,10.250250418051284,4.1014,0.91,1,1,2016 BLS median x wage growth,1,0,0
+39-7012,Travel Guides,39,Personal Care and Service,0.552707,1,36440.48840473424,32495.000000000004,10.503435754268,3.8200002,0.057,0,1,2016 BLS median x wage growth,1,0,0
+39-9011,Childcare Workers,39,Personal Care and Service,-0.1674963,0,27490.0,27680.0,10.221577581159291,2.856,0.084,0,0,Observed 2021,0,0,0
+39-9021,Personal Care Aides,39,Personal Care and Service,-0.2060442,0,24883.972144292045,32495.000000000004,10.121979186211846,2.6448998,0.74,1,1,2016 BLS median x wage growth,1,0,0
+39-9031,Fitness Trainers and Aerobics Instructors,39,Personal Care and Service,-1.2572,0,40700.0,45870.0,10.613983371430686,4.56,0.085,0,0,Observed 2021,0,0,0
+39-9032,Recreation Workers,39,Personal Care and Service,0.0970085,1,29680.0,32020.000000000004,10.298228697281317,4.7645,0.0061,0,0,Observed 2021,0,0,0
+39-9041,Residential Advisors,39,Personal Care and Service,0.7105829,1,31220.0,34950.0,10.348814194069423,4.955,0.064,0,0,Observed 2021,0,0,0
+41-1011,First-Line Supervisors of Retail Sales Workers,41,Sales and Related,0.2011382,1,39230.0,46890.0,10.577197039203599,2.6520002,0.28,0,0,Observed 2021,0,0,0
+41-1012,First-Line Supervisors of Non-Retail Sales Workers,41,Sales and Related,1.258639,1,79680.0,92320.0,11.28577389225848,4.6687,0.075,0,0,Observed 2021,0,0,0
+41-2011,Cashiers,41,Sales and Related,-0.1074713,0,27260.0,26770.0,10.213175705250524,1.7351,0.97,1,0,Observed 2021,0,0,0
+41-2012,Gaming Change Persons and Booth Cashiers,41,Sales and Related,-0.1038614,0,28600.0,29130.0,10.261161996807944,2.0591,0.83,1,0,Observed 2021,0,0,0
+41-2021,Counter and Rental Clerks,41,Sales and Related,0.1427099,1,31330.0,36170.0,10.352331383946238,3.3548,0.97,1,0,Observed 2021,0,0,0
+41-2022,Parts Salespersons,41,Sales and Related,-0.0136432,0,34260.0,36920.0,10.441733771878111,2.3442,0.98,1,0,Observed 2021,0,0,0
+41-2031,Retail Salespersons,41,Sales and Related,0.3573965,1,29120.0,31920.0,10.279180502310622,2.3097,0.92,1,0,Observed 2021,0,0,0
+41-3011,Advertising Sales Agents,41,Sales and Related,1.122101,1,52340.0,66540.0,10.865516176084137,4.4617,0.54,1,0,Observed 2021,0,0,0
+41-3021,Insurance Sales Agents,41,Sales and Related,1.426945,1,49840.0,69340.0,10.816573153461334,4.7291,0.92,1,0,Observed 2021,0,0,0
+41-3031,"Securities, Commodities, and Financial Services Sales Agents",41,Sales and Related,1.2599,1,62910.0,93260.0,11.049460412564075,4.6785665,0.016,0,0,Observed 2021,0,0,0
+41-3041,Travel Agents,41,Sales and Related,1.278436,1,43810.0,46580.0,10.687617380807945,3.9292,0.099,0,0,Observed 2021,0,0,0
+41-3099,"Sales Representatives, Services, All Other",41,Sales and Related,1.24178,1,59587.57745683802,46890.0,10.99520239939624,5.4673,,,1,2016 BLS median x wage growth,1,0,0
+41-4011,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",41,Sales and Related,0.9530722,1,94840.0,102750.0,11.459946540179342,4.6349,0.25,0,0,Observed 2021,0,0,0
+41-4012,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",41,Sales and Related,1.039019,1,61600.0,72390.0,11.02841714952161,5.0812,0.85,1,0,Observed 2021,0,0,0
+41-9011,Demonstrators and Product Promoters,41,Sales and Related,0.334189,1,32350.0,36990.0,10.384369299929046,1.6889,0.51,1,0,Observed 2021,0,0,0
+41-9012,Models,41,Sales and Related,-0.5034364,0,24827.211258926414,46890.0,10.119695558820707,1.3366,0.98,1,1,2016 BLS median x wage growth,1,0,0
+41-9021,Real Estate Brokers,41,Sales and Related,1.348025,1,62010.0,86490.0,11.035050941343924,5.2125998,0.97,1,0,Observed 2021,0,0,0
+41-9022,Real Estate Sales Agents,41,Sales and Related,0.7012568,1,48340.0,61480.0,10.786014654257475,2.9519,0.86,1,0,Observed 2021,0,0,0
+41-9031,Sales Engineers,41,Sales and Related,1.025903,1,103710.0,118630.0,11.54935382158378,5.6657,0.0041,0,0,Observed 2021,0,0,0
+41-9041,Telemarketers,41,Sales and Related,1.925633,1,28910.0,30670.0,10.271942835010393,1.9195,0.99,1,0,Observed 2021,0,0,0
+41-9091,"Door-To-Door Sales Workers, News and Street Vendors, and Related Workers",41,Sales and Related,1.511458,1,29390.0,34970.0,10.288409759412962,1.4347999,0.94,1,0,Observed 2021,0,0,0
+43-1011,First-Line Supervisors of Office and Administrative Support Workers,43,Office and Administrative Support,1.134282,1,60590.0,63380.0,11.011885141939034,4.584,0.014,0,0,Observed 2021,0,0,0
+43-2011,"Switchboard Operators, Including Answering Service",43,Office and Administrative Support,1.244421,1,30150.0,34590.0,10.313940202155331,2.892,0.96,1,0,Observed 2021,0,0,0
+43-2021,Telephone Operators,43,Office and Administrative Support,1.411687,1,37630.0,39370.0,10.535556883587484,1.8514,0.97,1,0,Observed 2021,0,0,0
+43-3011,Bill and Account Collectors,43,Office and Administrative Support,1.270176,1,37700.0,41280.0,10.537415373436103,3.3798,0.95,1,0,Observed 2021,0,0,0
+43-3021,Billing and Posting Clerks,43,Office and Administrative Support,1.135705,1,38330.0,42750.0,10.553988158374601,3.1113,0.96,1,0,Observed 2021,0,0,0
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",43,Office and Administrative Support,0.8181121,1,45560.0,45140.0,10.726785417561118,3.3738,0.98,1,0,Observed 2021,0,0,0
+43-3041,Gaming Cage Workers,43,Office and Administrative Support,0.4955334,1,29360.0,30770.0,10.287388482728453,1.9858999,0.39,0,0,Observed 2021,0,0,0
+43-3051,Payroll and Timekeeping Clerks,43,Office and Administrative Support,1.155485,1,47610.0,49560.0,10.770798102188564,3.5173,0.97,1,0,Observed 2021,0,0,0
+43-3061,Procurement Clerks,43,Office and Administrative Support,1.589915,1,45150.0,44930.0,10.717745558845131,4.7152,0.98,1,0,Observed 2021,0,0,0
+43-3071,Tellers,43,Office and Administrative Support,0.4310685,1,36310.0,34930.0,10.499848464408382,2.6844,0.98,1,0,Observed 2021,0,0,0
+43-4011,Brokerage Clerks,43,Office and Administrative Support,1.026384,1,54000.0,57710.0,10.896739325546411,4.3089,0.98,1,0,Observed 2021,0,0,0
+43-4021,Correspondence Clerks,43,Office and Administrative Support,1.184181,1,37920.0,41710.0,10.543233956368958,3.2555,0.86,1,0,Observed 2021,0,0,0
+43-4031,"Court, Municipal, and License Clerks",43,Office and Administrative Support,1.3362,1,44610.0,44870.0,10.705713328122311,3.4562335,0.46,0,0,Observed 2021,0,0,0
+43-4041,"Credit Authorizers, Checkers, and Clerks",43,Office and Administrative Support,1.54555,1,44710.0,44540.0,10.707952469228026,3.9003,0.97,1,0,Observed 2021,0,0,0
+43-4051,Customer Service Representatives,43,Office and Administrative Support,1.075894,1,36920.0,39070.0,10.516508688616788,4.3912,0.55,1,0,Observed 2021,0,0,0
+43-4061,"Eligibility Interviewers, Government Programs",43,Office and Administrative Support,1.416653,1,47420.0,48570.0,10.766799359619396,4.3912,0.7,1,0,Observed 2021,0,0,0
+43-4071,File Clerks,43,Office and Administrative Support,0.2403003,1,36360.0,36820.0,10.501224548291415,4.0538,0.97,1,0,Observed 2021,0,0,0
+43-4081,"Hotel, Motel, and Resort Desk Clerks",43,Office and Administrative Support,0.7106003,1,28080.0,28040.0,10.242812858139747,2.5993,0.94,1,0,Observed 2021,0,0,0
+43-4111,"Interviewers, Except Eligibility and Loan",43,Office and Administrative Support,1.44861,1,37220.0,38840.0,10.524601530196241,2.8375,0.94,1,0,Observed 2021,0,0,0
+43-4121,"Library Assistants, Clerical",43,Office and Administrative Support,0.2762258,1,29450.0,32490.000000000004,10.290449189079732,2.85,0.95,1,0,Observed 2021,0,0,0
+43-4131,Loan Interviewers and Clerks,43,Office and Administrative Support,1.274213,1,45940.0,44910.0,10.73509147624309,3.8543,0.92,1,0,Observed 2021,0,0,0
+43-4141,New Accounts Clerks,43,Office and Administrative Support,1.200969,1,37840.0,41250.0,10.541122023165814,2.5867,0.99,1,0,Observed 2021,0,0,0
+43-4151,Order Clerks,43,Office and Administrative Support,0.761112,1,37920.0,41820.0,10.543233956368958,3.1599,0.98,1,0,Observed 2021,0,0,0
+43-4161,"Human Resources Assistants, Except Payroll and Timekeeping",43,Office and Administrative Support,1.480714,1,45630.0,44840.0,10.728320673921449,4.5025997,0.9,1,0,Observed 2021,0,0,0
+43-4171,Receptionists and Information Clerks,43,Office and Administrative Support,1.032934,1,29950.0,32910.0,10.307284603543595,2.6479,0.96,1,0,Observed 2021,0,0,0
+43-4181,Reservation and Transportation Ticket Agents and Travel Clerks,43,Office and Administrative Support,0.4228141,1,39900.0,45630.0,10.594131602877955,2.2452,0.61,1,0,Observed 2021,0,0,0
+43-5011,Cargo and Freight Agents,43,Office and Administrative Support,1.254537,1,46910.0,48420.0,10.755986151322503,2.9198499,0.99,1,0,Observed 2021,0,0,0
+43-5021,Couriers and Messengers,43,Office and Administrative Support,-0.92241,0,33050.0,34270.0,10.405776845279833,2.4525,0.94,1,0,Observed 2021,0,0,0
+43-5031,"Police, Fire, and Ambulance Dispatchers",43,Office and Administrative Support,0.7743953,1,46670.0,47030.0,10.75085683894386,2.5505998,0.49,0,0,Observed 2021,0,0,0
+43-5032,"Dispatchers, Except Police, Fire, and Ambulance",43,Office and Administrative Support,1.128045,1,44050.0,46650.0,10.693080631364326,2.6491,0.96,1,0,Observed 2021,0,0,0
+43-5041,"Meter Readers, Utilities",43,Office and Administrative Support,-1.027005,0,45720.0,47430.0,10.730291117908747,2.7088,0.85,1,0,Observed 2021,0,0,0
+43-5051,Postal Service Clerks,43,Office and Administrative Support,-0.283523,0,52290.0,53210.0,10.864560427182177,2.348,0.95,1,0,Observed 2021,0,0,0
+43-5052,Postal Service Mail Carriers,43,Office and Administrative Support,-0.9672173,0,52440.0,54370.0,10.867424937877637,1.9987,0.68,1,0,Observed 2021,0,0,0
+43-5053,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",43,Office and Administrative Support,-1.007248,0,48550.0,51010.0,10.790349473719472,1.9981999,0.79,1,0,Observed 2021,0,0,0
+43-5061,"Production, Planning, and Expediting Clerks",43,Office and Administrative Support,0.6614221,1,48040.0,52220.0,10.77978927619392,3.7662,0.88,1,0,Observed 2021,0,0,0
+43-5071,"Shipping, Receiving, and Traffic Clerks",43,Office and Administrative Support,-0.7375154,0,36890.0,38210.0,10.515695790590721,2.8316002,0.98,1,0,Observed 2021,0,0,0
+43-5081,Stock Clerks and Order Fillers,43,Office and Administrative Support,-0.5232333,0,27063.590142332225,43955.0,10.20594456632918,2.049525,0.64,1,1,2016 BLS median x wage growth,1,0,0
+43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",43,Office and Administrative Support,-0.3528867,0,37610.0,39540.0,10.535025251464383,2.3805,0.95,1,0,Observed 2021,0,0,0
+43-6011,Executive Secretaries and Executive Administrative Assistants,43,Office and Administrative Support,1.106018,1,62060.0,66870.0,11.035856938002372,4.489,0.86,1,0,Observed 2021,0,0,0
+43-6012,Legal Secretaries,43,Office and Administrative Support,1.149438,1,47710.0,52540.0,10.772896298510153,4.189,0.98,1,0,Observed 2021,0,0,0
+43-6013,Medical Secretaries,43,Office and Administrative Support,1.2978,1,37450.0,39740.0,10.530761988945365,3.0825,0.81,1,0,Observed 2021,0,0,0
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",43,Office and Administrative Support,1.254248,1,37880.0,41080.0,10.542178547300015,3.3798,0.96,1,0,Observed 2021,0,0,0
+43-9011,Computer Operators,43,Office and Administrative Support,0.4078978,1,47985.65248810332,43955.0,10.77865733871073,4.3614,0.78,1,1,2016 BLS median x wage growth,1,0,0
+43-9021,Data Entry Keyers,43,Office and Administrative Support,0.1723307,1,35630.0,35940.0,10.480943258599881,2.9378,0.99,1,0,Observed 2021,0,0,0
+43-9022,Word Processors and Typists,43,Office and Administrative Support,0.5072381,1,44030.0,43370.0,10.6926264987498,2.9788,0.81,1,0,Observed 2021,0,0,0
+43-9031,Desktop Publishers,43,Office and Administrative Support,-0.0650455,0,46910.0,50930.0,10.755986151322503,5.0687,0.16,0,0,Observed 2021,0,0,0
+43-9041,Insurance Claims and Policy Processing Clerks,43,Office and Administrative Support,1.257163,1,45520.0,45790.0,10.725907068800213,3.2332,0.98,1,0,Observed 2021,0,0,0
+43-9051,"Mail Clerks and Mail Machine Operators, Except Postal Service",43,Office and Administrative Support,-0.7109466,0,32549.999999999996,34390.0,10.390532647636714,1.7312,0.94,1,0,Observed 2021,0,0,0
+43-9061,"Office Clerks, General",43,Office and Administrative Support,0.9108539,1,37030.0,38990.0,10.519483673907658,3.4469001,0.96,1,0,Observed 2021,0,0,0
+43-9071,"Office Machine Operators, Except Computer",43,Office and Administrative Support,-0.5773576,0,36630.0,37110.0,10.50862285577286,2.9617999,0.92,1,0,Observed 2021,0,0,0
+43-9081,Proofreaders and Copy Markers,43,Office and Administrative Support,1.436193,1,43940.0,46010.0,10.690580345938601,4.891,0.84,1,0,Observed 2021,0,0,0
+43-9111,Statistical Assistants,43,Office and Administrative Support,1.052958,1,48160.0,53420.0,10.782284079982702,6.6608,0.66,1,0,Observed 2021,0,0,0
+45-1011,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",45,"Farming, Fishing, and Forestry",-0.5575955,0,48640.0,54450.0,10.792201516640048,3.570375,0.57,1,0,Observed 2021,0,0,0
+45-2011,Agricultural Inspectors,45,"Farming, Fishing, and Forestry",-0.0081121,0,45140.0,47430.0,10.717524050371527,3.1029,0.94,1,0,Observed 2021,0,0,0
+45-2021,Animal Breeders,45,"Farming, Fishing, and Forestry",-0.9411108,0,40090.0,43270.0,10.598882205636553,2.3153,0.95,1,0,Observed 2021,0,0,0
+45-2041,"Graders and Sorters, Agricultural Products",45,"Farming, Fishing, and Forestry",-1.03238,0,29630.0,30400.0,10.29654264056761,1.5543001,0.41,0,0,Observed 2021,0,0,0
+45-2091,Agricultural Equipment Operators,45,"Farming, Fishing, and Forestry",-1.239969,0,36360.0,36280.0,10.501224548291415,1.7709,,,0,Observed 2021,0,0,0
+45-2092,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",45,"Farming, Fishing, and Forestry",-1.43235,0,29630.0,31440.0,10.29654264056761,1.6607001,,,0,Observed 2021,0,0,0
+45-2093,"Farmworkers, Farm, Ranch, and Aquacultural Animals",45,"Farming, Fishing, and Forestry",-1.088977,0,29630.0,32150.0,10.29654264056761,2.9699001,,,0,Observed 2021,0,0,0
+45-3011,Fishers and Related Fishing Workers,45,"Farming, Fishing, and Forestry",-1.51147,0,30775.752045244404,41520.0,10.334482387642606,2.1887999,0.83,1,1,2016 BLS median x wage growth,1,0,0
+45-3021,Hunters and Trappers,45,"Farming, Fishing, and Forestry",-1.374077,0,37090.0,41520.0,10.521102670483636,2.348,0.77,1,1,Major-group median,1,0,0
+45-4011,Forest and Conservation Workers,45,"Farming, Fishing, and Forestry",-0.9999521,0,30550.0,33690.0,10.327119964599742,4.9598002,0.87,1,0,Observed 2021,0,0,0
+45-4021,Fallers,45,"Farming, Fishing, and Forestry",-1.791424,0,47700.0,53760.0,10.772686676876432,1.4418,0.76,1,0,Observed 2021,0,0,0
+45-4022,Logging Equipment Operators,45,"Farming, Fishing, and Forestry",-1.355217,0,46400.0,43960.0,10.745054738214346,1.4547,0.79,1,0,Observed 2021,0,0,0
+45-4023,Log Graders and Scalers,45,"Farming, Fishing, and Forestry",-0.7029777,0,37820.0,41520.0,10.540593342212448,2.2897,0.97,1,0,Observed 2021,0,0,0
+47-1011,First-Line Supervisors of Construction Trades and Extraction Workers,47,Construction and Extraction,-0.3598737,0,72010.0,75060.0,11.184560277242912,3.254,0.17,0,0,Observed 2021,0,0,0
+47-2011,Boilermakers,47,Construction and Extraction,-1.121584,0,64290.00000000001,69070.0,11.071159377135732,2.0196,0.68,1,0,Observed 2021,0,0,0
+47-2021,Brickmasons and Blockmasons,47,Construction and Extraction,-1.606938,0,59340.0,61430.0,10.991038893844813,2.2139,0.82,1,0,Observed 2021,0,0,0
+47-2022,Stonemasons,47,Construction and Extraction,-1.483119,0,47610.0,50170.0,10.770798102188564,1.9143001,0.89,1,0,Observed 2021,0,0,0
+47-2031,Carpenters,47,Construction and Extraction,-1.245253,0,48260.0,55190.0,10.784358339179022,2.54135,0.72,1,0,Observed 2021,0,0,0
+47-2041,Carpet Installers,47,Construction and Extraction,-1.414355,0,46640.0,48710.0,10.750213821024374,1.9328,0.87,1,0,Observed 2021,0,0,0
+47-2042,"Floor Layers, Except Carpet, Wood, and Hard Tiles",47,Construction and Extraction,-1.049115,0,48060.0,53880.0,10.78020550929046,1.9936999,0.79,1,0,Observed 2021,0,0,0
+47-2043,Floor Sanders and Finishers,47,Construction and Extraction,-1.574358,0,39140.0,44380.0,10.574900240950067,1.8644,0.87,1,0,Observed 2021,0,0,0
+47-2044,Tile and Marble Setters,47,Construction and Extraction,-1.196271,0,47810.0,53330.0,10.77499010162015,1.6621001,0.75,1,0,Observed 2021,0,0,0
+47-2051,Cement Masons and Concrete Finishers,47,Construction and Extraction,-1.677608,0,47340.0,50900.0,10.765110883067974,1.6279,0.94,1,0,Observed 2021,0,0,0
+47-2053,Terrazzo Workers and Finishers,47,Construction and Extraction,-1.684962,0,48680.0,58380.0,10.793023547101463,2.081,0.88,1,0,Observed 2021,0,0,0
+47-2061,Construction Laborers,47,Construction and Extraction,-1.404981,0,37770.0,44130.0,10.539270415706502,1.8929,0.88,1,0,Observed 2021,0,0,0
+47-2071,"Paving, Surfacing, and Tamping Equipment Operators",47,Construction and Extraction,-1.303123,0,46960.0,50590.0,10.757051454501978,1.8336,0.83,1,0,Observed 2021,0,0,0
+47-2072,Pile-Driver Operators,47,Construction and Extraction,-1.454892,0,76260.0,75950.0,11.241903833411556,2.1814,0.82,1,0,Observed 2021,0,0,0
+47-2073,Operating Engineers and Other Construction Equipment Operators,47,Construction and Extraction,-1.173767,0,48360.0,56280.0,10.786428304728728,2.0827,0.95,1,0,Observed 2021,0,0,0
+47-2081,Drywall and Ceiling Tile Installers,47,Construction and Extraction,-1.496086,0,48040.0,54810.0,10.77978927619392,2.1601,0.79,1,0,Observed 2021,0,0,0
+47-2082,Tapers,47,Construction and Extraction,-1.344603,0,61080.0,65140.0,11.01993975933257,1.9629,0.62,1,0,Observed 2021,0,0,0
+47-2111,Electricians,47,Construction and Extraction,-0.9164291,0,60040.0,63310.0,11.002766285747398,3.0099,0.15,0,0,Observed 2021,0,0,0
+47-2121,Glaziers,47,Construction and Extraction,-1.267038,0,47180.0,51950.0,10.761725352961665,1.9486,0.73,1,0,Observed 2021,0,0,0
+47-2131,"Insulation Workers, Floor, Ceiling, and Wall",47,Construction and Extraction,-1.509682,0,39880.0,44810.0,10.593630224075774,1.7305,0.83,1,0,Observed 2021,0,0,0
+47-2132,"Insulation Workers, Mechanical",47,Construction and Extraction,-1.079884,0,48260.0,56260.0,10.784358339179022,1.8278,0.64,1,0,Observed 2021,0,0,0
+47-2141,"Painters, Construction and Maintenance",47,Construction and Extraction,-1.380682,0,45590.0,47140.0,10.727443673207487,2.4603,0.75,1,0,Observed 2021,0,0,0
+47-2142,Paperhangers,47,Construction and Extraction,-1.56578,0,47610.0,51560.0,10.770798102188564,2.1627,0.87,1,0,Observed 2021,0,0,0
+47-2151,Pipelayers,47,Construction and Extraction,-1.18099,0,45980.0,48510.0,10.735961798317172,2.0993,0.62,1,0,Observed 2021,0,0,0
+47-2152,"Plumbers, Pipefitters, and Steamfitters",47,Construction and Extraction,-1.119614,0,59880.0,63350.0,11.000097838533565,2.53445,0.35,0,0,Observed 2021,0,0,0
+47-2161,Plasterers and Stucco Masons,47,Construction and Extraction,-1.577907,0,48340.0,54810.0,10.786014654257475,1.3893,0.84,1,0,Observed 2021,0,0,0
+47-2171,Reinforcing Iron and Rebar Workers,47,Construction and Extraction,-1.781242,0,48830.0,58960.0,10.796100157055706,1.9302,0.9,1,0,Observed 2021,0,0,0
+47-2181,Roofers,47,Construction and Extraction,-1.553439,0,47110.0,48890.0,10.760240571694087,2.5859,0.9,1,0,Observed 2021,0,0,0
+47-2211,Sheet Metal Workers,47,Construction and Extraction,-1.244711,0,53440.0,58760.0,10.886314808210527,2.1934,0.82,1,0,Observed 2021,0,0,0
+47-2221,Structural Iron and Steel Workers,47,Construction and Extraction,-1.700957,0,58550.0,61270.0,10.977636369025863,2.1072001,0.83,1,0,Observed 2021,0,0,0
+47-2231,Solar Photovoltaic Installers,47,Construction and Extraction,-1.036982,0,47670.0,50710.0,10.772057548198871,2.5595,,,0,Observed 2021,0,0,0
+47-3011,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",47,Construction and Extraction,-1.82175,0,37870.0,43370.0,10.54191452089584,2.3722,0.83,1,0,Observed 2021,0,0,0
+47-3012,Helpers--Carpenters,47,Construction and Extraction,-1.370165,0,36690.0,37340.0,10.510259517349327,2.1367,0.92,1,0,Observed 2021,0,0,0
+47-3013,Helpers--Electricians,47,Construction and Extraction,-1.445099,0,36360.0,36720.0,10.501224548291415,2.0353,0.74,1,0,Observed 2021,0,0,0
+47-3014,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",47,Construction and Extraction,-1.71112,0,33370.0,35270.0,10.415412571745419,1.4062,0.94,1,0,Observed 2021,0,0,0
+47-3015,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",47,Construction and Extraction,-1.461957,0,35720.0,36350.0,10.483466034990435,2.9771,0.57,1,0,Observed 2021,0,0,0
+47-3016,Helpers--Roofers,47,Construction and Extraction,-1.667881,0,36360.0,36000.0,10.501224548291415,3.432,0.72,1,0,Observed 2021,0,0,0
+47-4011,Construction and Building Inspectors,47,Construction and Extraction,0.0676731,1,61640.0,68480.0,11.029066289434052,4.6258,0.63,1,0,Observed 2021,0,0,0
+47-4021,Elevator Installers and Repairers,47,Construction and Extraction,-0.9278526,0,97860.0,91320.0,11.491293164843114,3.5014,0.39,0,0,Observed 2021,0,0,0
+47-4031,Fence Erectors,47,Construction and Extraction,-1.675288,0,37700.0,41140.0,10.537415373436103,2.1573,0.92,1,0,Observed 2021,0,0,0
+47-4041,Hazardous Materials Removal Workers,47,Construction and Extraction,-0.7441202,0,46300.0,49280.0,10.742897240074326,2.8184001,0.53,1,0,Observed 2021,0,0,0
+47-4051,Highway Maintenance Workers,47,Construction and Extraction,-1.281572,0,45880.0,44340.0,10.733784571243307,2.1143,0.87,1,0,Observed 2021,0,0,0
+47-4061,Rail-Track Laying and Maintenance Equipment Operators,47,Construction and Extraction,-1.496825,0,61690.0,60770.0,11.029877122203684,1.9022,0.89,1,0,Observed 2021,0,0,0
+47-4071,Septic Tank Servicers and Sewer Pipe Cleaners,47,Construction and Extraction,-1.260409,0,44810.0,45390.0,10.710186607780189,1.8571,0.83,1,0,Observed 2021,0,0,0
+47-4091,Segmental Pavers,47,Construction and Extraction,-0.9494181,0,38063.849726191256,51950.0,10.547020284610168,2.3238,0.83,1,1,2016 BLS median x wage growth,1,0,0
+47-4099,"Construction and Related Workers, All Other",47,Construction and Extraction,-0.8711121,0,41878.18122276157,51950.0,10.642520235740616,3.2342,,,1,2016 BLS median x wage growth,1,0,0
+47-5011,"Derrick Operators, Oil and Gas",47,Construction and Extraction,-1.390568,0,47230.0,52140.0,10.762784562890163,1.4718001,0.8,1,0,Observed 2021,0,0,0
+47-5012,"Rotary Drill Operators, Oil and Gas",47,Construction and Extraction,-0.8803922,0,56380.0,61840.0,10.939869764668103,2.5789,0.53,1,0,Observed 2021,0,0,0
+47-5013,"Service Unit Operators, Oil, Gas, and Mining",47,Construction and Extraction,-1.068201,0,48410.0,55660.0,10.78746168293374,1.63,0.93,1,0,Observed 2021,0,0,0
+47-5021,"Earth Drillers, Except Oil and Gas",47,Construction and Extraction,-0.9993442,0,50358.257496386635,51950.0,10.826917886614197,1.9706,0.85,1,1,2016 BLS median x wage growth,1,0,0
+47-5031,"Explosives Workers, Ordnance Handling Experts, and Blasters",47,Construction and Extraction,-0.9547396,0,59224.307790497995,51950.0,10.989087341166332,2.4582999,0.48,0,1,2016 BLS median x wage growth,1,0,0
+47-5041,Continuous Mining Machine Operators,47,Construction and Extraction,-1.355229,0,60300.0,57430.0,11.007087382715277,2.1594,0.54,1,0,Observed 2021,0,0,0
+47-5042,Mine Cutting and Channeling Machine Operators,47,Construction and Extraction,-1.282551,0,58917.799009523595,51950.0,10.983898514303874,1.9195001,0.59,1,1,2016 BLS median x wage growth,1,0,0
+47-5051,"Rock Splitters, Quarry",47,Construction and Extraction,-1.614262,0,37700.0,41630.0,10.537415373436103,3.023,0.96,1,0,Observed 2021,0,0,0
+47-5061,"Roof Bolters, Mining",47,Construction and Extraction,-1.592865,0,64457.66142120905,51950.0,11.073763875176857,1.8671,0.49,0,1,2016 BLS median x wage growth,1,0,0
+47-5071,"Roustabouts, Oil and Gas",47,Construction and Extraction,-1.500306,0,38920.0,44730.0,10.56926353629994,1.7165,0.68,1,0,Observed 2021,0,0,0
+47-5081,Helpers--Extraction Workers,47,Construction and Extraction,-1.572339,0,37760.0,40860.0,10.539005620259436,2.0686,0.37,0,0,Observed 2021,0,0,0
+49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",49,"Installation, Maintenance, and Repair",-0.114278,0,71260.0,73590.0,11.174090439159826,3.4345,0.003,0,0,Observed 2021,0,0,0
+49-2011,"Computer, Automated Teller, and Office Machine Repairers",49,"Installation, Maintenance, and Repair",-0.4540974,0,40970.0,44170.0,10.620595370540917,3.4643,0.74,1,0,Observed 2021,0,0,0
+49-2021,"Radio, Cellular, and Tower Equipment Installers and Repairers",49,"Installation, Maintenance, and Repair",-0.7432581,0,60360.0,62500.0,11.008081912881785,3.36695,0.93,1,0,Observed 2021,0,0,0
+49-2022,"Telecommunications Equipment Installers and Repairers, Except Line Installers",49,"Installation, Maintenance, and Repair",-0.9385692,0,60370.0,60350.0,11.008247571790472,3.3521,0.36,0,0,Observed 2021,0,0,0
+49-2091,Avionics Technicians,49,"Installation, Maintenance, and Repair",-0.2635513,0,69280.0,69860.0,11.145911543236316,3.3662,0.7,1,0,Observed 2021,0,0,0
+49-2092,"Electric Motor, Power Tool, and Related Repairers",49,"Installation, Maintenance, and Repair",-0.9800403,0,46910.0,48740.0,10.755986151322503,3.132,0.76,1,0,Observed 2021,0,0,0
+49-2093,"Electrical and Electronics Installers and Repairers, Transportation Equipment",49,"Installation, Maintenance, and Repair",-0.910105,0,77250.0,70650.0,11.254802194759993,3.4833,0.91,1,0,Observed 2021,0,0,0
+49-2094,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",49,"Installation, Maintenance, and Repair",-0.7028455,0,61730.0,64230.00000000001,11.030525315387942,3.9815998,0.41,0,0,Observed 2021,0,0,0
+49-2095,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",49,"Installation, Maintenance, and Repair",-0.6720283,0,93420.0,87640.0,11.4448607340561,3.6599998,0.38,0,0,Observed 2021,0,0,0
+49-2096,"Electronic Equipment Installers and Repairers, Motor Vehicles",49,"Installation, Maintenance, and Repair",-0.8695781,0,40670.0,43690.0,10.61324599890127,2.6018,0.61,1,0,Observed 2021,0,0,0
+49-2097,Electronic Home Entertainment Equipment Installers and Repairers,49,"Installation, Maintenance, and Repair",-0.7303536,0,44790.0,46120.0,10.709740179201345,3.9017,0.65,1,0,Observed 2021,0,0,0
+49-2098,Security and Fire Alarm Systems Installers,49,"Installation, Maintenance, and Repair",-0.6848876,0,48320.0,52170.0,10.785600832608697,2.702,0.82,1,0,Observed 2021,0,0,0
+49-3011,Aircraft Mechanics and Service Technicians,49,"Installation, Maintenance, and Repair",-0.8144518,0,65379.99999999999,69470.0,11.087971680278201,3.4473,0.71,1,0,Observed 2021,0,0,0
+49-3021,Automotive Body and Related Repairers,49,"Installation, Maintenance, and Repair",-1.199119,0,47270.0,50660.0,10.763631123787283,2.1128001,0.91,1,0,Observed 2021,0,0,0
+49-3022,Automotive Glass Installers and Repairers,49,"Installation, Maintenance, and Repair",-1.234898,0,37920.0,40690.0,10.543233956368958,1.9223,0.55,1,0,Observed 2021,0,0,0
+49-3023,Automotive Service Technicians and Mechanics,49,"Installation, Maintenance, and Repair",-1.031144,0,46880.0,47990.0,10.755346424250893,2.6200001,0.59,1,0,Observed 2021,0,0,0
+49-3031,Bus and Truck Mechanics and Diesel Engine Specialists,49,"Installation, Maintenance, and Repair",-1.058387,0,48690.0,53020.0,10.793228949176747,2.1884,0.73,1,0,Observed 2021,0,0,0
+49-3041,Farm Equipment Mechanics and Service Technicians,49,"Installation, Maintenance, and Repair",-1.238646,0,46910.0,47250.0,10.755986151322503,2.9235,0.75,1,0,Observed 2021,0,0,0
+49-3042,"Mobile Heavy Equipment Mechanics, Except Engines",49,"Installation, Maintenance, and Repair",-1.258737,0,58030.0,57280.0,10.968715397184654,2.8353,0.4,0,0,Observed 2021,0,0,0
+49-3043,Rail Car Repairers,49,"Installation, Maintenance, and Repair",-1.48498,0,60250.0,60400.0,11.0062578513529,2.4048,0.88,1,0,Observed 2021,0,0,0
+49-3051,Motorboat Mechanics and Service Technicians,49,"Installation, Maintenance, and Repair",-0.9378443,0,46730.0,46660.0,10.752141635694471,2.8377,0.66,1,0,Observed 2021,0,0,0
+49-3052,Motorcycle Mechanics,49,"Installation, Maintenance, and Repair",-0.6656164,0,38170.0,41970.0,10.549805145739276,2.9785,0.79,1,0,Observed 2021,0,0,0
+49-3053,Outdoor Power Equipment and Other Small Engine Mechanics,49,"Installation, Maintenance, and Repair",-0.9614864,0,37540.0,40360.0,10.533162310140499,2.5478,0.93,1,0,Observed 2021,0,0,0
+49-3091,Bicycle Repairers,49,"Installation, Maintenance, and Repair",-0.8226086,0,34690.0,34360.0,10.454206739963796,1.8607999,0.94,1,0,Observed 2021,0,0,0
+49-3092,Recreational Vehicle Service Technicians,49,"Installation, Maintenance, and Repair",-0.8694882,0,43560.0,44930.0,10.681894577046897,2.7839,0.59,1,0,Observed 2021,0,0,0
+49-3093,Tire Repairers and Changers,49,"Installation, Maintenance, and Repair",-1.422963,0,29580.0,32520.000000000004,10.294853736264791,2.2628,0.7,1,0,Observed 2021,0,0,0
+49-9011,Mechanical Door Repairers,49,"Installation, Maintenance, and Repair",-1.281903,0,45060.0,45520.0,10.715750213986235,1.9478999,0.91,1,0,Observed 2021,0,0,0
+49-9012,"Control and Valve Installers and Repairers, Except Mechanical Door",49,"Installation, Maintenance, and Repair",-0.7805839,0,62760.0,67310.0,11.047073206846969,2.7383,0.63,1,0,Observed 2021,0,0,0
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",49,"Installation, Maintenance, and Repair",-0.8960592,0,48630.0,54690.0,10.791995903397831,3.2566,0.65,1,0,Observed 2021,0,0,0
+49-9031,Home Appliance Repairers,49,"Installation, Maintenance, and Repair",-0.9281666,0,44320.0,45340.0,10.699191321421166,2.2198,0.72,1,0,Observed 2021,0,0,0
+49-9041,Industrial Machinery Mechanics,49,"Installation, Maintenance, and Repair",-1.217021,0,59840.0,58780.0,10.99942961264836,3.1896,0.67,1,0,Observed 2021,0,0,0
+49-9043,"Maintenance Workers, Machinery",49,"Installation, Maintenance, and Repair",-1.015195,0,48900.0,53570.0,10.797532675462964,2.9898,0.86,1,0,Observed 2021,0,0,0
+49-9044,Millwrights,49,"Installation, Maintenance, and Repair",-1.283911,0,60330.0,61260.0,11.007584771434807,2.5217998,0.59,1,0,Observed 2021,0,0,0
+49-9045,"Refractory Materials Repairers, Except Brickmasons",49,"Installation, Maintenance, and Repair",-1.208758,0,54250.0,54760.0,10.901358271402707,2.3063,0.82,1,0,Observed 2021,0,0,0
+49-9051,Electrical Power-Line Installers and Repairers,49,"Installation, Maintenance, and Repair",-1.118984,0,78310.0,79060.0,11.268430587744984,2.6026,0.097,0,0,Observed 2021,0,0,0
+49-9052,Telecommunications Line Installers and Repairers,49,"Installation, Maintenance, and Repair",-1.054143,0,60190.0,62250.0,11.005261504541817,2.2836,0.49,0,0,Observed 2021,0,0,0
+49-9061,Camera and Photographic Equipment Repairers,49,"Installation, Maintenance, and Repair",-0.35977,0,38200.0,44260.0,10.550590794594667,2.8902001,0.97,1,0,Observed 2021,0,0,0
+49-9062,Medical Equipment Repairers,49,"Installation, Maintenance, and Repair",-0.5367757,0,49910.0,56420.0,10.817976662463655,3.2288,0.27,0,0,Observed 2021,0,0,0
+49-9063,Musical Instrument Repairers and Tuners,49,"Installation, Maintenance, and Repair",-0.5843092,0,37160.0,39740.0,10.522988192927775,2.8211,0.91,1,0,Observed 2021,0,0,0
+49-9064,Watch Repairers,49,"Installation, Maintenance, and Repair",-0.6192911,0,44250.0,45460.0,10.697610650436076,3.3229,0.99,1,0,Observed 2021,0,0,0
+49-9071,"Maintenance and Repair Workers, General",49,"Installation, Maintenance, and Repair",-1.06955,0,43180.0,44920.0,10.673132704068799,2.5681,0.64,1,0,Observed 2021,0,0,0
+49-9081,Wind Turbine Service Technicians,49,"Installation, Maintenance, and Repair",-0.9838256,0,56260.0,58580.0,10.937739082043848,3.0852,,,0,Observed 2021,0,0,0
+49-9091,"Coin, Vending, and Amusement Machine Servicers and Repairers",49,"Installation, Maintenance, and Repair",-0.8515025,0,39040.0,42010.0,10.57234204052703,2.1001,0.94,1,0,Observed 2021,0,0,0
+49-9092,Commercial Divers,49,"Installation, Maintenance, and Repair",-1.08214,0,60360.0,82010.0,11.008081912881785,3.3377,0.18,0,0,Observed 2021,0,0,0
+49-9093,"Fabric Menders, Except Garment",49,"Installation, Maintenance, and Repair",-1.464355,0,30560.06068085501,51379.99999999999,10.327449228908558,3.3429,0.96,1,1,2016 BLS median x wage growth,1,0,0
+49-9094,Locksmiths and Safe Repairers,49,"Installation, Maintenance, and Repair",-0.9909422,0,46910.0,47810.0,10.755986151322503,2.3999999,0.77,1,0,Observed 2021,0,0,0
+49-9095,Manufactured Building and Mobile Home Installers,49,"Installation, Maintenance, and Repair",-1.439807,0,36360.0,35830.0,10.501224548291415,1.4201,0.18,0,0,Observed 2021,0,0,0
+49-9096,Riggers,49,"Installation, Maintenance, and Repair",-1.277513,0,48130.0,52100.0,10.781660962297154,2.096,0.89,1,0,Observed 2021,0,0,0
+49-9097,Signal and Track Switch Repairers,49,"Installation, Maintenance, and Repair",-1.147593,0,80570.0,74220.0,11.296881650771242,3.882,0.9,1,0,Observed 2021,0,0,0
+49-9098,"Helpers--Installation, Maintenance, and Repair Workers",49,"Installation, Maintenance, and Repair",-1.320576,0,33100.0,35090.0,10.407288561365155,1.9474001,0.79,1,0,Observed 2021,0,0,0
+49-9099,"Installation, Maintenance, and Repair Workers, All Other",49,"Installation, Maintenance, and Repair",-0.7931647,0,42570.0,45380.0,10.658905058822198,2.6116998,,,0,Observed 2021,0,0,0
+51-1011,First-Line Supervisors of Production and Operating Workers,51,Production,-0.0370227,0,61790.0,67330.0,11.031496818055025,3.4679,0.016,0,0,Observed 2021,0,0,0
+51-2011,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",51,Production,-0.9270664,0,49480.0,55380.0,10.809323826506423,3.0625,0.79,1,0,Observed 2021,0,0,0
+51-2021,"Coil Winders, Tapers, and Finishers",51,Production,-0.8689131,0,38360.0,42460.0,10.554770528997375,2.4011,0.73,1,0,Observed 2021,0,0,0
+51-2022,Electrical and Electronic Equipment Assemblers,51,Production,-0.7516789,0,35543.6664159573,41340.0,10.478517259470346,2.0604,0.95,1,1,2016 BLS median x wage growth,1,0,0
+51-2023,Electromechanical Equipment Assemblers,51,Production,-0.6523108,0,37859.51053887499,41340.0,10.541637496493664,3.0687,0.97,1,1,2016 BLS median x wage growth,1,0,0
+51-2031,Engine and Other Machine Assemblers,51,Production,-1.044632,0,47440.0,48110.0,10.767221033671607,2.5437,0.82,1,0,Observed 2021,0,0,0
+51-2041,Structural Metal Fabricators and Fitters,51,Production,-1.077573,0,45480.0,45730.0,10.725027947864472,2.7245,0.41,0,0,Observed 2021,0,0,0
+51-2091,Fiberglass Laminators and Fabricators,51,Production,-1.276767,0,35044.17062473975,41340.0,10.464364562646098,2.0906,0.93,1,1,2016 BLS median x wage growth,1,0,0
+51-2092,Team Assemblers,51,Production,-0.8316012,0,34124.64428181655,41340.0,10.43777510845686,2.0678,0.97,1,1,2016 BLS median x wage growth,1,0,0
+51-2093,Timing Device Assemblers and Adjusters,51,Production,-0.6354496,0,42048.463878858456,41340.0,10.64657813391001,2.3418999,0.98,1,1,2016 BLS median x wage growth,1,0,0
+51-3011,Bakers,51,Production,-0.4742939,0,29750.0,32299.999999999996,10.300584410973777,2.0203,0.89,1,0,Observed 2021,0,0,0
+51-3021,Butchers and Meat Cutters,51,Production,-0.976576,0,36050.0,35670.0,10.492662142713096,1.9662,0.93,1,0,Observed 2021,0,0,0
+51-3022,"Meat, Poultry, and Fish Cutters and Trimmers",51,Production,-1.0259,0,29730.0,31680.0,10.299911915992144,1.4926,0.94,1,0,Observed 2021,0,0,0
+51-3023,Slaughterers and Meat Packers,51,Production,-1.542946,0,29900.0,32009.999999999996,10.305613759378778,1.9251,0.6,1,0,Observed 2021,0,0,0
+51-3091,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",51,Production,-0.7900841,0,35480.0,36280.0,10.476724436423515,2.045,0.91,1,0,Observed 2021,0,0,0
+51-3092,Food Batchmakers,51,Production,-0.4268211,0,35780.0,36190.0,10.48514435706271,1.9243,0.7,1,0,Observed 2021,0,0,0
+51-3093,Food Cooking Machine Operators and Tenders,51,Production,-0.6185341,0,35890.0,35430.0,10.488213984141654,2.25,0.61,1,0,Observed 2021,0,0,0
+51-4011,"Computer-Controlled Machine Tool Operators, Metal and Plastic",51,Production,-0.8881877,0,43002.046753001036,41340.0,10.669002992449908,3.3099,0.86,1,1,2016 BLS median x wage growth,1,0,0
+51-4012,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",51,Production,-0.341184,0,57419.31163587097,41340.0,10.95813596537385,3.4991,0.36,0,1,2016 BLS median x wage growth,1,0,0
+51-4021,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.324775,0,37750.0,40520.0,10.538740754677171,2.1162999,0.91,1,0,Observed 2021,0,0,0
+51-4022,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-0.880991,0,44520.0,44410.0,10.70369380538948,1.8230001,0.93,1,0,Observed 2021,0,0,0
+51-4023,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.186053,0,46210.0,46210.0,10.740951503864313,2.1051,0.83,1,0,Observed 2021,0,0,0
+51-4031,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.149575,0,37630.0,40000.0,10.535556883587484,2.2267,0.78,1,0,Observed 2021,0,0,0
+51-4032,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,-0.8868215,0,38580.0,43240.0,10.56048928645972,3.0725,0.94,1,0,Observed 2021,0,0,0
+51-4033,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.194061,0,37550.0,40030.0,10.53342865719228,2.2128,0.95,1,0,Observed 2021,0,0,0
+51-4034,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.126104,0,44240.0,44270.0,10.697384636196217,2.4702,0.84,1,0,Observed 2021,0,0,0
+51-4035,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-0.8670107,0,46850.0,47100.0,10.754706287666568,2.6033,0.98,1,0,Observed 2021,0,0,0
+51-4041,Machinists,51,Production,-0.9782187,0,47730.0,49020.0,10.773315409999942,2.9387,0.65,1,0,Observed 2021,0,0,0
+51-4051,Metal-Refining Furnace Operators and Tenders,51,Production,-1.303524,0,46690.0,46440.0,10.751285287964983,1.6414,0.88,1,0,Observed 2021,0,0,0
+51-4052,"Pourers and Casters, Metal",51,Production,-1.143326,0,45850.0,44910.0,10.733130477684611,1.7682999,0.87,1,0,Observed 2021,0,0,0
+51-4061,"Model Makers, Metal and Plastic",51,Production,-0.8677119,0,55630.0,59080.0,10.926477903069339,3.0233,0.93,1,0,Observed 2021,0,0,0
+51-4062,"Patternmakers, Metal and Plastic",51,Production,-0.7883947,0,48090.0,49840.0,10.780829534271708,2.9465,0.9,1,0,Observed 2021,0,0,0
+51-4071,Foundry Mold and Coremakers,51,Production,-1.641733,0,37710.0,39980.0,10.537680590252403,2.0776,0.67,1,0,Observed 2021,0,0,0
+51-4072,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.108139,0,36370.0,37530.0,10.501499537981035,1.8396001,0.95,1,0,Observed 2021,0,0,0
+51-4081,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",51,Production,-0.8448762,0,37630.0,40830.0,10.535556883587484,2.1921,0.91,1,0,Observed 2021,0,0,0
+51-4111,Tool and Die Makers,51,Production,-0.6871514,0,57000.0,56150.0,10.950806546816688,3.4209998,0.84,1,0,Observed 2021,0,0,0
+51-4121,"Welders, Cutters, Solderers, and Brazers",51,Production,-1.297821,0,47010.0,48290.0,10.758115624018176,2.26875,0.94,1,0,Observed 2021,0,0,0
+51-4122,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",51,Production,-1.047832,0,38580.0,42950.0,10.56048928645972,2.1123,0.61,1,0,Observed 2021,0,0,0
+51-4191,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",51,Production,-1.171104,0,38450.0,41560.0,10.55711397493379,1.9059,0.91,1,0,Observed 2021,0,0,0
+51-4192,"Layout Workers, Metal and Plastic",51,Production,-0.9359565,0,51690.0,52340.0,10.853019618190086,2.6278,0.84,1,0,Observed 2021,0,0,0
+51-4193,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",51,Production,-0.8283305,0,37200.0,38580.0,10.524064040261237,1.6576,0.92,1,0,Observed 2021,0,0,0
+51-4194,"Tool Grinders, Filers, and Sharpeners",51,Production,-1.097234,0,38430.0,43660.0,10.556593683558889,2.4062,0.88,1,0,Observed 2021,0,0,0
+51-5111,Prepress Technicians and Workers,51,Production,-0.0014732,0,42610.0,43800.0,10.659844246493957,3.3898,0.97,1,0,Observed 2021,0,0,0
+51-5112,Printing Press Operators,51,Production,-0.84434,0,37770.0,41120.0,10.539270415706502,2.1426,0.83,1,0,Observed 2021,0,0,0
+51-5113,Print Binding and Finishing Workers,51,Production,-0.9139293,0,36590.0,37060.0,10.507530258013253,2.1012,0.95,1,0,Observed 2021,0,0,0
+51-6011,Laundry and Dry-Cleaning Workers,51,Production,-0.8894878,0,28350.0,27830.0,10.252382309155898,1.354,0.71,1,0,Observed 2021,0,0,0
+51-6021,"Pressers, Textile, Garment, and Related Materials",51,Production,-1.853906,0,28680.0,28110.0,10.263955294713556,2.7131999,0.81,1,0,Observed 2021,0,0,0
+51-6031,Sewing Machine Operators,51,Production,-1.272624,0,29690.0,30880.0,10.298565567757805,1.6268001,0.89,1,0,Observed 2021,0,0,0
+51-6041,Shoe and Leather Workers and Repairers,51,Production,-1.006982,0,31450.0,34890.0,10.356154262128587,2.4969,0.52,1,0,Observed 2021,0,0,0
+51-6042,Shoe Machine Operators and Tenders,51,Production,-1.052404,0,28560.0,29920.0,10.25976241645352,1.8475001,0.97,1,0,Observed 2021,0,0,0
+51-6051,"Sewers, Hand",51,Production,-1.019362,0,29930.0,31350.0,10.306616600846745,2.5185,0.99,1,0,Observed 2021,0,0,0
+51-6052,"Tailors, Dressmakers, and Custom Sewers",51,Production,-0.6065376,0,31420.0,35430.0,10.355199911809612,2.0289001,0.84,1,0,Observed 2021,0,0,0
+51-6061,Textile Bleaching and Dyeing Machine Operators and Tenders,51,Production,-0.9229649,0,29930.0,31940.0,10.306616600846745,2.5328,0.97,1,0,Observed 2021,0,0,0
+51-6062,"Textile Cutting Machine Setters, Operators, and Tenders",51,Production,-1.116033,0,29960.0,33100.0,10.307618437631156,1.6769,0.95,1,0,Observed 2021,0,0,0
+51-6063,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",51,Production,-1.155505,0,33990.0,33640.0,10.433821642690162,2.023,0.73,1,0,Observed 2021,0,0,0
+51-6064,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",51,Production,-1.416544,0,30020.0,33050.0,10.309619105187453,1.4616001,0.96,1,0,Observed 2021,0,0,0
+51-6091,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",51,Production,-0.9238047,0,37550.0,40600.0,10.53342865719228,1.8705,0.88,1,0,Observed 2021,0,0,0
+51-6092,Fabric and Apparel Patternmakers,51,Production,-0.3332033,0,58650.0,64069.99999999999,10.979342854081622,3.5125,0.0049,0,0,Observed 2021,0,0,0
+51-6093,Upholsterers,51,Production,-1.405178,0,37420.0,38220.0,10.529960599828081,1.5618,0.39,0,0,Observed 2021,0,0,0
+51-7011,Cabinetmakers and Bench Carpenters,51,Production,-1.326847,0,37540.0,40070.0,10.533162310140499,2.1526,0.92,1,0,Observed 2021,0,0,0
+51-7021,Furniture Finishers,51,Production,-1.238141,0,36580.0,37310.0,10.507256921944856,1.6771,0.87,1,0,Observed 2021,0,0,0
+51-7031,"Model Makers, Wood",51,Production,-0.8021085,0,60780.0,60040.0,11.015016066470784,2.2477,0.96,1,0,Observed 2021,0,0,0
+51-7032,"Patternmakers, Wood",51,Production,-1.208153,0,46920.0,51020.0,10.756199302767412,2.6833,0.91,1,0,Observed 2021,0,0,0
+51-7041,"Sawing Machine Setters, Operators, and Tenders, Wood",51,Production,-1.265049,0,35340.0,35280.0,10.472770745873687,2.0674999,0.86,1,0,Observed 2021,0,0,0
+51-7042,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",51,Production,-1.203906,0,36090.0,35560.0,10.493771097636834,1.9076,0.97,1,0,Observed 2021,0,0,0
+51-8011,Nuclear Power Reactor Operators,51,Production,0.408817,1,104260.0,111220.0,11.554643058322096,3.2732,0.95,1,0,Observed 2021,0,0,0
+51-8012,Power Distributors and Dispatchers,51,Production,0.2565828,1,98530.0,95520.0,11.49811634931652,2.9298,0.64,1,0,Observed 2021,0,0,0
+51-8013,Power Plant Operators,51,Production,-0.4411169,0,80850.0,83740.0,11.300350865005253,2.3586,0.85,1,0,Observed 2021,0,0,0
+51-8021,Stationary Engineers and Boiler Operators,51,Production,-0.579769,0,63500.0,70510.0,11.058795184880783,2.4094,0.89,1,0,Observed 2021,0,0,0
+51-8031,Water and Wastewater Treatment Plant and System Operators,51,Production,-0.5590585,0,47880.0,52320.0,10.77645315967191,3.0556,0.61,1,0,Observed 2021,0,0,0
+51-8091,Chemical Plant and System Operators,51,Production,-0.560149,0,70200.0,69020.0,11.159103590013903,3.5138998,0.85,1,0,Observed 2021,0,0,0
+51-8092,Gas Plant Operators,51,Production,-0.5741886,0,77850.0,76970.0,11.262539177262145,2.6227,0.78,1,0,Observed 2021,0,0,0
+51-8093,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",51,Production,-0.6505692,0,79540.0,80500.0,11.284015318761682,2.6289,0.71,1,0,Observed 2021,0,0,0
+51-8099,"Plant and System Operators, All Other",51,Production,-0.8108405,0,50250.0,55480.0,10.824765825921322,2.6827,0.86,1,0,Observed 2021,0,0,0
+51-9011,Chemical Equipment Operators and Tenders,51,Production,-0.6780245,0,48090.0,52450.0,10.780829534271708,3.0056,0.76,1,0,Observed 2021,0,0,0
+51-9012,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",51,Production,-1.048361,0,46030.0,47060.0,10.737048636811288,2.0478,0.88,1,0,Observed 2021,0,0,0
+51-9021,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",51,Production,-1.135783,0,38760.0,42790.0,10.565144066004702,2.2271001,0.97,1,0,Observed 2021,0,0,0
+51-9022,"Grinding and Polishing Workers, Hand",51,Production,-1.219517,0,35670.0,35990.0,10.482065278352938,2.2131,0.97,1,0,Observed 2021,0,0,0
+51-9023,"Mixing and Blending Machine Setters, Operators, and Tenders",51,Production,-0.940904,0,38420.0,42490.0,10.556333436322548,2.2238,0.83,1,0,Observed 2021,0,0,0
+51-9031,"Cutters and Trimmers, Hand",51,Production,-0.9457526,0,30230.0,34330.0,10.316590087773504,1.5399,0.64,1,0,Observed 2021,0,0,0
+51-9032,"Cutting and Slicing Machine Setters, Operators, and Tenders",51,Production,-1.198831,0,37810.0,40010.0,10.54032889688498,1.7078,0.86,1,0,Observed 2021,0,0,0
+51-9041,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",51,Production,-1.137883,0,37660.0,40050.0,10.536353802211144,2.5608,0.93,1,0,Observed 2021,0,0,0
+51-9051,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",51,Production,-0.846812,0,43710.0,43910.0,10.68533218785736,2.1256,0.37,0,0,Observed 2021,0,0,0
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",51,Production,-0.1556781,0,38580.0,44810.0,10.56048928645972,2.5397,0.98,1,0,Observed 2021,0,0,0
+51-9071,Jewelers and Precious Stone and Metal Workers,51,Production,-0.6366536,0,46640.0,47090.0,10.750213821024374,2.6719332,0.95,1,0,Observed 2021,0,0,0
+51-9081,Dental Laboratory Technicians,51,Production,-0.4373581,0,45770.0,47320.0,10.731384133647687,2.9049,0.97,1,0,Observed 2021,0,0,0
+51-9082,Medical Appliance Technicians,51,Production,-0.5483078,0,45280.0,46320.0,10.720620712877064,4.316,0.45,0,0,Observed 2021,0,0,0
+51-9083,Ophthalmic Laboratory Technicians,51,Production,-0.9183928,0,37270.0,38910.0,10.525943992473303,3.0107,0.97,1,0,Observed 2021,0,0,0
+51-9111,Packaging and Filling Machine Operators and Tenders,51,Production,-1.010728,0,35960.0,36750.0,10.490162488585556,1.9021,0.98,1,0,Observed 2021,0,0,0
+51-9121,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",51,Production,-1.278573,0,37223.78862277993,41340.0,10.524703314988587,1.7289001,0.91,1,1,2016 BLS median x wage growth,1,0,0
+51-9122,"Painters, Transportation Equipment",51,Production,-1.568217,0,47849.42636322581,41340.0,10.775814408579896,2.3812,0.69,1,1,2016 BLS median x wage growth,1,0,0
+51-9123,"Painting, Coating, and Decorating Workers",51,Production,-0.9510761,0,37330.0,38250.0,10.527552571908629,1.7778,0.92,1,0,Observed 2021,0,0,0
+51-9141,Semiconductor Processors,51,Production,-0.7132968,0,39870.0,45910.0,10.5933794403754,1.9986,0.88,1,0,Observed 2021,0,0,0
+51-9151,Photographic Process Workers and Processing Machine Operators,51,Production,-0.4977627,0,36590.0,40300.0,10.507530258013253,2.4013999,0.99,1,0,Observed 2021,0,0,0
+51-9191,Adhesive Bonding Machine Operators and Tenders,51,Production,-1.285473,0,37630.0,38580.0,10.535556883587484,2.0737,0.95,1,0,Observed 2021,0,0,0
+51-9192,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51,Production,-1.124215,0,35090.0,35820.0,10.465671468577261,1.8852,0.81,1,0,Observed 2021,0,0,0
+51-9193,Cooling and Freezing Equipment Operators and Tenders,51,Production,-1.03085,0,40390.0,42910.0,10.60633750855746,1.9029,0.93,1,0,Observed 2021,0,0,0
+51-9194,Etchers and Engravers,51,Production,-0.774569,0,36590.0,36970.0,10.507530258013253,2.0623,0.98,1,0,Observed 2021,0,0,0
+51-9195,"Molders, Shapers, and Casters, Except Metal and Plastic",51,Production,-1.241238,0,37500.0,39020.0,10.532096211958502,2.54255,0.9,1,0,Observed 2021,0,0,0
+51-9196,"Paper Goods Machine Setters, Operators, and Tenders",51,Production,-0.9174437,0,44820.0,44180.0,10.710409747354918,2.0099,0.67,1,0,Observed 2021,0,0,0
+51-9197,Tire Builders,51,Production,-1.462842,0,47940.0,47840.0,10.777705507988376,1.8779999,0.94,1,0,Observed 2021,0,0,0
+51-9198,Helpers--Production Workers,51,Production,-1.35537,0,30000.0,32910.0,10.308952660644293,1.8705001,0.66,1,0,Observed 2021,0,0,0
+51-9199,"Production Workers, All Other",51,Production,-1.3628,0,32930.0,36230.0,10.40213937537041,3.1532,,,0,Observed 2021,0,0,0
+53-1011,Aircraft Cargo Handling Supervisors,53,Transportation and Material Moving,-0.7511079,0,53763.91061832442,54360.0,10.892357714707781,2.7568,0.066,0,1,2016 BLS median x wage growth,1,0,0
+53-1021,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",53,Transportation and Material Moving,0.1384267,1,53616.33231637378,54360.0,10.889609008040056,3.3277001,0.42,0,1,2016 BLS median x wage growth,1,0,0
+53-1031,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,53,Transportation and Material Moving,0.0677804,1,65013.918097792215,54360.0,11.082356650537797,2.6135,0.029,0,1,2016 BLS median x wage growth,1,0,0
+53-2011,"Airline Pilots, Copilots, and Flight Engineers",53,Transportation and Material Moving,-0.7584905,0,202180.0,198190.0,12.216913668708049,5.5242,0.18,0,0,Observed 2021,0,0,1
+53-2012,Commercial Pilots,53,Transportation and Material Moving,-0.6443627,0,99640.0,115080.0,11.509318969376118,4.2137,0.55,1,0,Observed 2021,0,0,0
+53-2021,Air Traffic Controllers,53,Transportation and Material Moving,0.647652,1,129750.0,127920.0,11.773364801028135,3.6264,0.11,0,0,Observed 2021,0,0,0
+53-2022,Airfield Operations Specialists,53,Transportation and Material Moving,0.2457533,1,47880.0,54360.0,10.77645315967191,4.7463,0.71,1,0,Observed 2021,0,0,0
+53-2031,Flight Attendants,53,Transportation and Material Moving,-0.3649124,0,61640.0,62280.0,11.029066289434052,3.543,0.35,0,0,Observed 2021,0,0,0
+53-3011,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",53,Transportation and Material Moving,-0.8443602,0,29120.0,31060.0,10.279180502310622,2.6481,0.25,0,0,Observed 2021,0,0,0
+53-3021,"Bus Drivers, Transit and Intercity",53,Transportation and Material Moving,-1.050048,0,45170.31257396809,54360.0,10.718195348570868,1.9161,0.67,1,1,2016 BLS median x wage growth,1,0,0
+53-3022,"Bus Drivers, School or Special Client",53,Transportation and Material Moving,-0.728628,0,34226.81387547469,54360.0,10.440764647305226,2.739,0.89,1,1,2016 BLS median x wage growth,1,0,0
+53-3031,Driver/Sales Workers,53,Transportation and Material Moving,-0.7222196,0,29280.0,31970.0,10.284659968075248,1.8014,0.98,1,0,Observed 2021,0,0,0
+53-3032,Heavy and Tractor-Trailer Truck Drivers,53,Transportation and Material Moving,-1.400404,0,48310.0,50340.0,10.785393857548453,2.4042,0.79,1,0,Observed 2021,0,0,0
+53-3033,Light Truck or Delivery Services Drivers,53,Transportation and Material Moving,-1.200241,0,38280.0,42630.0,10.55268284556689,1.8225,0.69,1,0,Observed 2021,0,0,0
+53-3041,Taxi Drivers and Chauffeurs,53,Transportation and Material Moving,-0.9380351,0,27585.790287696018,54360.0,10.225056074478534,2.4274,0.89,1,1,2016 BLS median x wage growth,1,0,0
+53-4011,Locomotive Engineers,53,Transportation and Material Moving,-0.9161659,0,79740.0,72940.0,11.286526620935346,2.34,0.96,1,0,Observed 2021,0,0,0
+53-4012,Locomotive Firers,53,Transportation and Material Moving,-1.072977,0,66103.7270968123,54360.0,11.09898040998106,2.5,0.93,1,1,2016 BLS median x wage growth,1,0,0
+53-4013,"Rail Yard Engineers, Dinkey Operators, and Hostlers",53,Transportation and Material Moving,-1.021101,0,61090.0,58070.0,11.020103465643812,2.4032,0.91,1,0,Observed 2021,0,0,0
+53-4021,"Railroad Brake, Signal, and Switch Operators",53,Transportation and Material Moving,-1.306099,0,64219.265702673394,54360.0,11.070058533487096,1.983,0.83,1,1,2016 BLS median x wage growth,1,0,0
+53-4031,Railroad Conductors and Yardmasters,53,Transportation and Material Moving,-0.5790616,0,63960.0,66990.0,11.06601316694789,2.2638001,0.83,1,0,Observed 2021,0,0,0
+53-4041,Subway and Streetcar Operators,53,Transportation and Material Moving,-0.9125129,0,81180.0,71520.0,11.304424190392888,2.8809,0.86,1,0,Observed 2021,0,0,0
+53-5011,Sailors and Marine Oilers,53,Transportation and Material Moving,-1.269228,0,46720.0,57800.0,10.751927617502108,2.0727,0.83,1,0,Observed 2021,0,0,0
+53-5021,"Captains, Mates, and Pilots of Water Vessels",53,Transportation and Material Moving,-0.7930261,0,81640.0,98330.0,11.310074616923782,3.0563667,0.27,0,0,Observed 2021,0,0,0
+53-5022,Motorboat Operators,53,Transportation and Material Moving,-1.176522,0,38670.0,44410.0,10.562819384601342,2.7871,0.62,1,0,Observed 2021,0,0,0
+53-5031,Ship Engineers,53,Transportation and Material Moving,-0.5671973,0,82410.0,96910.0,11.31946206775743,2.8559,0.041,0,0,Observed 2021,0,0,0
+53-6011,Bridge and Lock Tenders,53,Transportation and Material Moving,-0.7989979,0,45390.0,44760.0,10.72304709545051,1.6784999,0.97,1,0,Observed 2021,0,0,0
+53-6021,Parking Lot Attendants,53,Transportation and Material Moving,-1.037648,0,29240.0,29210.0,10.283292913863715,1.6555,0.87,1,0,Observed 2021,0,0,0
+53-6031,Automotive and Watercraft Service Attendants,53,Transportation and Material Moving,-1.108146,0,29330.0,29960.0,10.286366161971497,2.1121,0.83,1,0,Observed 2021,0,0,0
+53-6041,Traffic Technicians,53,Transportation and Material Moving,0.1289119,1,48610.0,53210.0,10.7915845500395,3.4011,0.9,1,0,Observed 2021,0,0,0
+53-6051,Transportation Inspectors,53,Transportation and Material Moving,-0.3175816,0,79770.0,77620.0,11.286902772905176,3.4915667,0.9,1,0,Observed 2021,0,0,0
+53-6061,"Transportation Attendants, Except Flight Attendants",53,Transportation and Material Moving,-0.1178739,0,30470.0,34380.0,10.324497871979755,1.8627,0.75,1,0,Observed 2021,0,0,0
+53-7011,Conveyor Operators and Tenders,53,Transportation and Material Moving,-0.8455815,0,36420.0,37010.0,10.502873353281599,1.407,0.93,1,0,Observed 2021,0,0,0
+53-7021,Crane and Tower Operators,53,Transportation and Material Moving,-1.351634,0,62240.0,65269.99999999999,11.038753158852273,2.5279,0.9,1,0,Observed 2021,0,0,0
+53-7031,Dredge Operators,53,Transportation and Material Moving,-1.25554,0,46210.0,50530.0,10.740951503864313,2.0994,0.92,1,0,Observed 2021,0,0,0
+53-7032,Excavating and Loading Machine and Dragline Operators,53,Transportation and Material Moving,-1.364242,0,46577.982531035705,54360.0,10.748883230586125,1.8254,0.94,1,1,2016 BLS median x wage growth,1,0,0
+53-7033,"Loading Machine Operators, Underground Mining",53,Transportation and Material Moving,-1.390484,0,60643.32992463873,54360.0,11.012764931813846,1.6135,0.5,0,1,2016 BLS median x wage growth,1,0,0
+53-7041,Hoist and Winch Operators,53,Transportation and Material Moving,-1.126569,0,52300.0,58450.0,10.864751650053014,2.1391,0.65,1,0,Observed 2021,0,0,0
+53-7051,Industrial Truck and Tractor Operators,53,Transportation and Material Moving,-1.575411,0,38380.0,40950.0,10.555291769561691,2.004,0.93,1,0,Observed 2021,0,0,0
+53-7061,Cleaners of Vehicles and Equipment,53,Transportation and Material Moving,-1.535339,0,29280.0,30550.0,10.284659968075248,1.8034,0.37,0,0,Observed 2021,0,0,0
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",53,Transportation and Material Moving,-1.49843,0,31230.0,34950.0,10.349134450277123,2.0613,0.85,1,0,Observed 2021,0,0,0
+53-7063,Machine Feeders and Offbearers,53,Transportation and Material Moving,-1.013417,0,37010.0,36660.0,10.518943425380202,1.9016,0.93,1,0,Observed 2021,0,0,0
+53-7064,"Packers and Packagers, Hand",53,Transportation and Material Moving,-1.193372,0,29940.0,30950.0,10.30695065797362,2.0913,0.38,0,0,Observed 2021,0,0,0
+53-7071,Gas Compressor and Gas Pumping Station Operators,53,Transportation and Material Moving,-0.8727033,0,70720.0,67130.0,11.166483697311525,2.7424002,0.91,1,0,Observed 2021,0,0,0
+53-7072,"Pump Operators, Except Wellhead Pumpers",53,Transportation and Material Moving,-0.9716578,0,49580.0,54400.0,10.811342805589181,2.3247,0.9,1,0,Observed 2021,0,0,0
+53-7073,Wellhead Pumpers,53,Transportation and Material Moving,-1.099431,0,63740.0,67170.0,11.062567587971328,2.3178,0.84,1,0,Observed 2021,0,0,0
+53-7081,Refuse and Recyclable Material Collectors,53,Transportation and Material Moving,-1.262763,0,38500.0,42780.0,10.558413520275876,1.8003,0.93,1,0,Observed 2021,0,0,0
+53-7111,Mine Shuttle Car Operators,53,Transportation and Material Moving,-1.497306,0,64083.039577795884,54360.0,11.067935014727702,1.9573001,0.37,0,1,2016 BLS median x wage growth,1,0,0
+53-7121,"Tank Car, Truck, and Ship Loaders",53,Transportation and Material Moving,-1.403185,0,49390.0,55330.0,10.807503253534671,2.0072,0.72,1,0,Observed 2021,0,0,0

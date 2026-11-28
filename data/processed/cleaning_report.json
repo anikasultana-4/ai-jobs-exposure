@@ -1,0 +1,56 @@
+{
+  "rows_per_file": {
+    "ai_exposure": 774,
+    "salary": 831,
+    "education": 773,
+    "automation": 702
+  },
+  "duplicate_soc_codes": {
+    "ai_exposure": 0,
+    "salary": 0,
+    "education": 0,
+    "automation": 0
+  },
+  "matched_rows": {
+    "salary": 667,
+    "education": 773,
+    "automation": 685
+  },
+  "missing_before_cleaning": {
+    "mean_salary_k": 105,
+    "median_salary_k": 107,
+    "education": 1,
+    "automation_prob": 89
+  },
+  "wage_growth_2016_2021": 1.1352177073125933,
+  "salary_imputation_counts": {
+    "2016 BLS median x wage growth": 93,
+    "Above BLS cap (set to $208,000)": 9,
+    "Major-group median": 5
+  },
+  "unmatched_automation_examples": [
+    "Education Administrators, All Other",
+    "Funeral Service Managers",
+    "Human Resources Specialists",
+    "Labor Relations Specialists",
+    "Fundraisers",
+    "Information Security Analysts",
+    "Web Developers",
+    "Computer Network Architects",
+    "Computer User Support Specialists",
+    "Computer Network Support Specialists",
+    "Computer Occupations, All Other",
+    "Biologists",
+    "Community Health Workers",
+    "Business Teachers, Postsecondary",
+    "Computer Science Teachers, Postsecondary"
+  ],
+  "salary_outlier_fence": 133570.0,
+  "salary_outliers": 22,
+  "missing_after_cleaning": {
+    "automation_prob": 89,
+    "high_automation": 89,
+    "median_2016": 3
+  },
+  "final_rows": 774
+}
